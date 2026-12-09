@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:27:23+00:00",
+ "generated_at": "2026-12-09T07:40:42+00:00",
  "sources": [
   {
    "key": "greenhouse:adyen",
@@ -7,8 +7,8 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/adyen",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.9,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.7,
    "ok": true,
    "error": null,
    "total": 237,
@@ -34,11 +34,11 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/affirm",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.7,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.1,
    "ok": true,
    "error": null,
-   "total": 224,
+   "total": 225,
    "matched": 0,
    "near_misses": [
     "Chief of Staff Director, Product | Remote US",
@@ -51,8 +51,8 @@
     "Senior Product Manager | Remote UK",
     "Senior Product Manager, 1: Many Merchant Growth | Remote Canada",
     "Senior Product Manager, 1: Many Merchant Growth | Remote US",
-    "Senior Product Manager, Consumer Payments | Remote Canada",
-    "Senior Product Manager, Consumer Payments | Remote US"
+    "Senior Product Manager, Consumer Payments | Remote US",
+    "Senior Product Manager, Consumer Payments | Remote Canada"
    ]
   },
   {
@@ -61,8 +61,8 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/airwallex",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.9,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.4,
    "ok": true,
    "error": null,
    "total": 519,
@@ -83,13 +83,32 @@
    ]
   },
   {
+   "key": "ashby:alchemy",
+   "name": "Alchemy",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/alchemy",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
+   "ok": true,
+   "error": null,
+   "total": 14,
+   "matched": 0,
+   "near_misses": [
+    "Senior Product Designer | San Francisco",
+    "Product Lead, Developer Experience  | San Francisco",
+    "Product Marketing Manager, Platform | San Francisco",
+    "Customer Product Engineer, EMEA | Bucharest"
+   ]
+  },
+  {
    "key": "greenhouse:alloy",
    "name": "Alloy",
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/alloy",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 31,
@@ -102,13 +121,40 @@
    ]
   },
   {
+   "key": "greenhouse:binance",
+   "name": "Binance",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/binance",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.2,
+   "ok": true,
+   "error": null,
+   "total": 223,
+   "matched": 0,
+   "near_misses": [
+    "AI Agent Product Manager | Hong Kong; Singapore",
+    "AI Evaluation Product Manager | Hong Kong",
+    "AI Product Manager | Singapore",
+    "AI & Recommendation Product Manager | Hong Kong; Singapore; Taiwan",
+    "Binance Acceleration Program - Product Data Analyst  | Hong Kong; Singapore; Taiwan",
+    "Binance Accelerator Program - Strategy Product Manager   | Singapore",
+    "Content Product Manager（12 months contractor） | Singapore",
+    "Earn Product Operation Manager (Tradfi) | Hong Kong",
+    "Earn Product Operations & User Growth | Taiwan",
+    "Global Product Marketing Lead | Hong Kong",
+    "Institutional Product Solutions Senior Specialist | Hong Kong; Singapore",
+    "Payment Product Manager (Fiat) | Hong Kong; Singapore"
+   ]
+  },
+  {
    "key": "greenhouse:bitgo",
    "name": "BitGo",
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/bitgo",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.3,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 55,
@@ -134,8 +180,8 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 18.0,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 15.4,
    "ok": true,
    "error": null,
    "total": 81,
@@ -143,13 +189,35 @@
    "near_misses": []
   },
   {
+   "key": "greenhouse:block",
+   "name": "Block",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/block",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.0,
+   "ok": true,
+   "error": null,
+   "total": 183,
+   "matched": 0,
+   "near_misses": [
+    "Growth Marketing Creative Production Lead | Bay Area, CA, United States of America",
+    "Product Partnerships Manager | Bay Area, CA, United States of America",
+    "Product Specialist Manager, Square | Bay Area, CA, United States of America",
+    "Senior Data Engineer, Product | Bay Area, CA, United States of America",
+    "Senior Software Engineer, Product Platform | Bay Area, CA, United States of America",
+    "Senior Software Engineer, Product Platform | New York, NY, United States of America",
+    "Staff iOS Software Engineer, Product Platform | Bay Area, CA, United States of America"
+   ]
+  },
+  {
    "key": "greenhouse:bluevineindia",
    "name": "Bluevine",
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/bluevineindia",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 2,
@@ -162,8 +230,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/brex",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.7,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.6,
    "ok": true,
    "error": null,
    "total": 264,
@@ -189,15 +257,15 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://broadridge.wd5.myworkdayjobs.com/Careers",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 63.5,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 170.9,
    "ok": true,
    "error": null,
    "total": 150,
    "matched": 0,
    "near_misses": [
-    "Product Analyst (Hybrid NYC / Remote) | New York, NY",
-    "Product Analyst — Virtual Events and Shareholder Meetings | Edgewood, NY"
+    "Product Analyst (Hybrid NYC / Remote) | 2 Locations",
+    "Product Analyst — Virtual Events and Shareholder Meetings | 2 Locations"
    ]
   },
   {
@@ -206,8 +274,8 @@
    "ats": "ashby",
    "segment": "Startup",
    "careers": "https://jobs.ashbyhq.com/bureau",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 19,
@@ -221,13 +289,29 @@
    ]
   },
   {
+   "key": "greenhouse:carta",
+   "name": "Carta",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/carta",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
+   "ok": true,
+   "error": null,
+   "total": 75,
+   "matched": 0,
+   "near_misses": [
+    "Senior / Lead Product Marketing Manager | New York, NY; San Francisco, CA; Seattle, WA"
+   ]
+  },
+  {
    "key": "greenhouse:chime",
    "name": "Chime",
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/chime",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.5,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.9,
    "ok": true,
    "error": null,
    "total": 78,
@@ -253,8 +337,8 @@
    "ats": "ashby",
    "segment": "Large",
    "careers": "https://jobs.ashbyhq.com/circle",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
    "ok": true,
    "error": null,
    "total": 2,
@@ -267,8 +351,8 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://citi.wd5.myworkdayjobs.com/2",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 46.2,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 46.9,
    "ok": true,
    "error": null,
    "total": 259,
@@ -281,8 +365,8 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/coinbase",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.5,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.7,
    "ok": true,
    "error": null,
    "total": 255,
@@ -308,8 +392,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/complyadvantage",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 22,
@@ -325,8 +409,8 @@
    "ats": "lever",
    "segment": "Mid-size",
    "careers": "https://jobs.lever.co/cred",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 2.8,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 10,
@@ -336,13 +420,40 @@
    ]
   },
   {
+   "key": "lever:crypto",
+   "name": "Crypto.com",
+   "ats": "lever",
+   "segment": "Large",
+   "careers": "https://jobs.lever.co/crypto",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.9,
+   "ok": true,
+   "error": null,
+   "total": 104,
+   "matched": 0,
+   "near_misses": [
+    "(Senior) Product Manager, Fiat & FCM | California",
+    "(Senior) Product Manager, Fiat & FCM | Malta",
+    "(Senior) Product Manager, Fiat & FCM | Singapore",
+    "Backend Production Support Engineer | Hong Kong",
+    "OG.com - (Senior) Product Designer - Predictions Market | California",
+    "OG.com - (Senior) Product Designer - Predictions Market | San Francisco",
+    "OG.com - Product Operations Manager - Merchandising & Discovery | California",
+    "OG.com - Senior Product Manager - Fiat Onboarding | California",
+    "OG.com - Senior Product Manager - Predictions | California",
+    "Senior/ Principal Product Manager, Trading(Crypto.com App) | California",
+    "Senior/Principal Product Manager, User Onboarding & Growth (Crypto.com App) | California",
+    "VP, Product Analytics | San Francisco"
+   ]
+  },
+  {
    "key": "workday:db/DBWebsite",
    "name": "Deutsche Bank",
    "ats": "workday",
    "segment": "Large",
    "careers": "https://db.wd3.myworkdayjobs.com/DBWebsite",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 44.8,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 46.1,
    "ok": true,
    "error": null,
    "total": 222,
@@ -355,8 +466,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/ebanx",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.3,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 41,
@@ -381,11 +492,25 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://equifax.wd5.myworkdayjobs.com/External",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 15.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 17.3,
    "ok": true,
    "error": null,
-   "total": 84,
+   "total": 83,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "smartrecruiters:experian",
+   "name": "Experian",
+   "ats": "smartrecruiters",
+   "segment": "Large",
+   "careers": "https://jobs.smartrecruiters.com/experian",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.9,
+   "ok": true,
+   "error": null,
+   "total": 164,
    "matched": 0,
    "near_misses": []
   },
@@ -395,8 +520,8 @@
    "ats": "lever",
    "segment": "Startup",
    "careers": "https://jobs.lever.co/fampay",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.6,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 8,
@@ -409,8 +534,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/feedzai",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
    "ok": true,
    "error": null,
    "total": 12,
@@ -425,8 +550,8 @@
    "ats": "lever",
    "segment": "Startup",
    "careers": "https://jobs.lever.co/epifi",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
    "ok": true,
    "error": null,
    "total": 0,
@@ -439,7 +564,7 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/fireblocks",
-   "checked_at": "2026-12-09T07:27:23+00:00",
+   "checked_at": "2026-12-09T07:40:42+00:00",
    "seconds": 0.3,
    "ok": true,
    "error": null,
@@ -457,15 +582,45 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://fiserv.wd5.myworkdayjobs.com/EXT",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 88.7,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 81.2,
    "ok": true,
    "error": null,
    "total": 171,
    "matched": 0,
    "near_misses": [
-    "Applied Intelligence Product Analyst | 2 Locations"
+    "Applied Intelligence Product Analyst | Alpharetta, Georgia"
    ]
+  },
+  {
+   "key": "ashby:fundingcircle",
+   "name": "Funding Circle",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/fundingcircle",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
+   "ok": true,
+   "error": null,
+   "total": 18,
+   "matched": 0,
+   "near_misses": [
+    "Head of Product, Multi-Product Experience | London"
+   ]
+  },
+  {
+   "key": "greenhouse:galileo",
+   "name": "Galileo",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/galileo",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
+   "ok": true,
+   "error": null,
+   "total": 15,
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "greenhouse:gemini",
@@ -473,11 +628,39 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/gemini",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
    "ok": true,
    "error": null,
    "total": 7,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "greenhouse:gocardless",
+   "name": "GoCardless",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/gocardless",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
+   "ok": true,
+   "error": null,
+   "total": 23,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "smartrecruiters:gripinvest",
+   "name": "Grip Invest",
+   "ats": "smartrecruiters",
+   "segment": "Startup",
+   "careers": "https://jobs.smartrecruiters.com/gripinvest",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 0,
    "matched": 0,
    "near_misses": []
   },
@@ -487,8 +670,8 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/groww",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
    "ok": true,
    "error": null,
    "total": 10,
@@ -498,13 +681,43 @@
    ]
   },
   {
+   "key": "greenhouse:highnote",
+   "name": "Highnote",
+   "ats": "greenhouse",
+   "segment": "Startup",
+   "careers": "https://job-boards.greenhouse.io/highnote",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 9,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "greenhouse:jumio",
+   "name": "Jumio",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/jumio",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
+   "ok": true,
+   "error": null,
+   "total": 16,
+   "matched": 0,
+   "near_misses": [
+    "Product and Project Marketing Specialist (Temp to Hire) | USA (remote)"
+   ]
+  },
+  {
    "key": "ashby:kraken.com",
    "name": "Kraken",
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/kraken.com",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.3,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.9,
    "ok": true,
    "error": null,
    "total": 49,
@@ -523,13 +736,58 @@
    ]
   },
   {
+   "key": "smartrecruiters:kredx",
+   "name": "KredX",
+   "ats": "smartrecruiters",
+   "segment": "Startup",
+   "careers": "https://jobs.smartrecruiters.com/kredx",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 5,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "smartrecruiters:lendingkart",
+   "name": "Lendingkart",
+   "ats": "smartrecruiters",
+   "segment": "Mid-size",
+   "careers": "https://jobs.smartrecruiters.com/lendingkart",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "greenhouse:lithic",
+   "name": "Lithic",
+   "ats": "greenhouse",
+   "segment": "Startup",
+   "careers": "https://job-boards.greenhouse.io/lithic",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 12,
+   "matched": 0,
+   "near_misses": [
+    "Senior Software Engineer, Product Platform | Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, Netherlands, or ",
+    "Staff Product Manager, Privacy | Remote"
+   ]
+  },
+  {
    "key": "workday:mastercard/CorporateCareers",
    "name": "Mastercard",
    "ats": "workday",
    "segment": "Large",
    "careers": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 95.9,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 97.1,
    "ok": true,
    "error": null,
    "total": 149,
@@ -544,7 +802,7 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/mercury",
-   "checked_at": "2026-12-09T07:27:23+00:00",
+   "checked_at": "2026-12-09T07:40:42+00:00",
    "seconds": 0.4,
    "ok": true,
    "error": null,
@@ -571,7 +829,7 @@
    "ats": "ashby",
    "segment": "Startup",
    "careers": "https://jobs.ashbyhq.com/moderntreasury",
-   "checked_at": "2026-12-09T07:27:23+00:00",
+   "checked_at": "2026-12-09T07:40:42+00:00",
    "seconds": 0.2,
    "ok": true,
    "error": null,
@@ -582,13 +840,29 @@
    ]
   },
   {
+   "key": "ashby:mollie",
+   "name": "Mollie",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/mollie",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.7,
+   "ok": true,
+   "error": null,
+   "total": 44,
+   "matched": 0,
+   "near_misses": [
+    "Product Manager II - Growth | Milan"
+   ]
+  },
+  {
    "key": "greenhouse:moniepoint",
    "name": "Moniepoint",
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/moniepoint",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.3,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 69,
@@ -603,8 +877,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/monzo",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.5,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.7,
    "ok": true,
    "error": null,
    "total": 65,
@@ -629,8 +903,8 @@
    "ats": "lever",
    "segment": "Mid-size",
    "careers": "https://jobs.lever.co/moonpay",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.8,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.7,
    "ok": true,
    "error": null,
    "total": 22,
@@ -645,8 +919,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/n26",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 28,
@@ -662,8 +936,8 @@
    "ats": "lever",
    "segment": "Mid-size",
    "careers": "https://jobs.lever.co/nium",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.9,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.7,
    "ok": true,
    "error": null,
    "total": 37,
@@ -683,11 +957,11 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
-   "checked_at": "2026-12-09T07:27:23+00:00",
+   "checked_at": "2026-12-09T07:40:42+00:00",
    "seconds": 32.8,
    "ok": true,
    "error": null,
-   "total": 195,
+   "total": 196,
    "matched": 0,
    "near_misses": []
   },
@@ -697,8 +971,8 @@
    "ats": "ashby",
    "segment": "Large",
    "careers": "https://jobs.ashbyhq.com/nubank",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.7,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.8,
    "ok": true,
    "error": null,
    "total": 101,
@@ -719,13 +993,27 @@
    ]
   },
   {
+   "key": "ashby:oaknorth",
+   "name": "OakNorth",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/oaknorth",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.6,
+   "ok": true,
+   "error": null,
+   "total": 35,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
    "key": "greenhouse:okx",
    "name": "OKX",
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/okx",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 1.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.6,
    "ok": true,
    "error": null,
    "total": 403,
@@ -746,13 +1034,29 @@
    ]
   },
   {
+   "key": "ashby:oyster",
+   "name": "Oyster",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/oyster",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.6,
+   "ok": true,
+   "error": null,
+   "total": 17,
+   "matched": 0,
+   "near_misses": [
+    "Senior Director, Product (Employer of Record) | EMEA"
+   ]
+  },
+  {
    "key": "ashby:paddle",
    "name": "Paddle",
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/paddle",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.6,
    "ok": true,
    "error": null,
    "total": 12,
@@ -765,8 +1069,8 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/paxos",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 25,
@@ -785,11 +1089,11 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/payoneer",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.9,
    "ok": true,
    "error": null,
-   "total": 97,
+   "total": 96,
    "matched": 1,
    "near_misses": [
     "Director of Product Management - MIS | Herzliya, Tel Aviv District, Israel",
@@ -809,8 +1113,8 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://paypal.wd1.myworkdayjobs.com/jobs",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 17.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 18.2,
    "ok": true,
    "error": null,
    "total": 120,
@@ -823,8 +1127,8 @@
    "ats": "lever",
    "segment": "Large",
    "careers": "https://jobs.lever.co/paytm",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 4.5,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.4,
    "ok": true,
    "error": null,
    "total": 190,
@@ -850,8 +1154,8 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/persona",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 9,
@@ -864,8 +1168,8 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/plaid",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.5,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.1,
    "ok": true,
    "error": null,
    "total": 139,
@@ -891,7 +1195,7 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/pleo",
-   "checked_at": "2026-12-09T07:27:23+00:00",
+   "checked_at": "2026-12-09T07:40:42+00:00",
    "seconds": 0.5,
    "ok": true,
    "error": null,
@@ -905,8 +1209,8 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/ramp",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.8,
    "ok": true,
    "error": null,
    "total": 187,
@@ -932,8 +1236,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 16,
@@ -943,6 +1247,20 @@
     "Product Manager II - AI  | Bengaluru",
     "Senior Product Manager | Bengaluru"
    ]
+  },
+  {
+   "key": "smartrecruiters:refyne",
+   "name": "Refyne",
+   "ats": "smartrecruiters",
+   "segment": "Startup",
+   "careers": "https://jobs.smartrecruiters.com/refyne",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 7,
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "remoteok",
@@ -976,8 +1294,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/ripple",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.5,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.9,
    "ok": true,
    "error": null,
    "total": 99,
@@ -1001,8 +1319,8 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/robinhood",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.9,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.0,
    "ok": true,
    "error": null,
    "total": 180,
@@ -1028,8 +1346,8 @@
    "ats": "ashby",
    "segment": "Startup",
    "careers": "https://jobs.ashbyhq.com/sardine",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
    "ok": true,
    "error": null,
    "total": 33,
@@ -1045,8 +1363,8 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/socure",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.6,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
    "ok": true,
    "error": null,
    "total": 80,
@@ -1071,8 +1389,8 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/sofi",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.7,
    "ok": true,
    "error": null,
    "total": 60,
@@ -1093,8 +1411,8 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://statestreet.wd1.myworkdayjobs.com/Global",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 37.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 38.3,
    "ok": true,
    "error": null,
    "total": 234,
@@ -1107,8 +1425,8 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/stripe",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 1.3,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.1,
    "ok": true,
    "error": null,
    "total": 738,
@@ -1129,13 +1447,78 @@
    ]
   },
   {
+   "key": "ashby:synctera",
+   "name": "Synctera",
+   "ats": "ashby",
+   "segment": "Startup",
+   "careers": "https://jobs.ashbyhq.com/synctera",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 1,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "lever:tala",
+   "name": "Tala",
+   "ats": "lever",
+   "segment": "Mid-size",
+   "careers": "https://jobs.lever.co/tala",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.5,
+   "ok": true,
+   "error": null,
+   "total": 10,
+   "matched": 0,
+   "near_misses": [
+    "Senior Product Analyst | Mexico",
+    "Senior Product Manager, Fraud & Risk | India"
+   ]
+  },
+  {
+   "key": "greenhouse:tamara",
+   "name": "Tamara",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/tamara",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 34,
+   "matched": 0,
+   "near_misses": [
+    "Senior Product Engineer - Backend | India",
+    "Senior Product Manager - Card Issuance | Riyadh, Saudi Arabia",
+    "Senior Product Manager - LMS  | Riyadh, Saudi Arabia"
+   ]
+  },
+  {
+   "key": "ashby:thought-machine",
+   "name": "Thought Machine",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/thought-machine",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 31,
+   "matched": 0,
+   "near_misses": [
+    "Senior Product Manager - Vault Expansion | Portugal, Lisbon"
+   ]
+  },
+  {
    "key": "greenhouse:thunes",
    "name": "Thunes",
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/thunes",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
    "ok": true,
    "error": null,
    "total": 39,
@@ -1150,8 +1533,8 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/tide",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.7,
    "ok": true,
    "error": null,
    "total": 86,
@@ -1177,8 +1560,8 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/toast",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 1.1,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.0,
    "ok": true,
    "error": null,
    "total": 273,
@@ -1202,8 +1585,8 @@
    "ats": "workday",
    "segment": "Large",
    "careers": "https://transunion.wd5.myworkdayjobs.com/TransUnion",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 30.4,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 30.6,
    "ok": true,
    "error": null,
    "total": 154,
@@ -1211,13 +1594,158 @@
    "near_misses": []
   },
   {
+   "key": "greenhouse:treasuryprime",
+   "name": "Treasury Prime",
+   "ats": "greenhouse",
+   "segment": "Startup",
+   "careers": "https://job-boards.greenhouse.io/treasuryprime",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 2,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "ashby:truelayer",
+   "name": "TrueLayer",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/truelayer",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 5,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "smartrecruiters:turtlemint",
+   "name": "Turtlemint",
+   "ats": "smartrecruiters",
+   "segment": "Mid-size",
+   "careers": "https://jobs.smartrecruiters.com/turtlemint",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "greenhouse:upgrade",
+   "name": "Upgrade",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/upgrade",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
+   "ok": true,
+   "error": null,
+   "total": 25,
+   "matched": 0,
+   "near_misses": [
+    "Director, Product Management - Fraud | San Francisco",
+    "Senior Product Designer, Growth | San Francisco",
+    "Senior Product Manager, Home Improvement | San Francisco",
+    "Senior Product Manager, OneCard/Co-Brand | San Francisco"
+   ]
+  },
+  {
+   "key": "greenhouse:upstart",
+   "name": "Upstart",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/upstart",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.4,
+   "ok": true,
+   "error": null,
+   "total": 75,
+   "matched": 0,
+   "near_misses": [
+    "Director of Product, Machine Learning & Decisioning Platforms | United States | Remote",
+    "Join our Product Talent Community! | United States | Remote",
+    "Principal Product Manager, Growth | United States | Remote",
+    "Product Quality Manager, Home Lending & Auto | United States | Remote",
+    "Product Quality Manager, Unsecured Lending | United States | Remote",
+    "Senior Product Designer, Growth | United States | Remote",
+    "Senior Product Manager | United States | Remote"
+   ]
+  },
+  {
+   "key": "smartrecruiters:upstox",
+   "name": "Upstox",
+   "ats": "smartrecruiters",
+   "segment": "Mid-size",
+   "careers": "https://jobs.smartrecruiters.com/upstox",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "greenhouse:westernunion",
+   "name": "Western Union",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/westernunion",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 3,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "smartrecruiters:wise",
+   "name": "Wise",
+   "ats": "smartrecruiters",
+   "segment": "Large",
+   "careers": "https://jobs.smartrecruiters.com/wise",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 1.7,
+   "ok": true,
+   "error": null,
+   "total": 302,
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "greenhouse:xendit",
+   "name": "Xendit",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/xendit",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 18,
+   "matched": 0,
+   "near_misses": [
+    "Product Director | Jakarta, Indonesia; Kuala Lumpur, Malaysia; Singapore, Singapore",
+    "Product Manager - Developer Experience | Bali, Indonesia; Bangkok, Thailand; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines",
+    "Senior Product Manager - Cards | India; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Singapore, Singapore",
+    "Senior Product Manager - Payments Acceptance (Merchant of Record) | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Mumbai, I",
+    "Senior Product Manager - XenPlatform | Bangalore, India ; Jakarta, Indonesia; Kuala Lumpur, Malaysia; Manila, Philippines; Mumbai, India; Si"
+   ]
+  },
+  {
    "key": "lever:zeta",
    "name": "Zeta",
    "ats": "lever",
    "segment": "Mid-size",
    "careers": "https://jobs.lever.co/zeta",
-   "checked_at": "2026-12-09T07:27:23+00:00",
-   "seconds": 1.0,
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.9,
    "ok": true,
    "error": null,
    "total": 37,
@@ -1229,356 +1757,2072 @@
     "Product Security Engineer II | Hyderabad",
     "Vice President, Product and Solutions Engineering | East Coast"
    ]
+  },
+  {
+   "key": "greenhouse:zuora",
+   "name": "Zuora",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/zuora",
+   "checked_at": "2026-12-09T07:40:42+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 43,
+   "matched": 0,
+   "near_misses": [
+    "AI Product Manager, Enterprise AI | Foster City, California, United States",
+    "Principal Product Manager | Foster City, California, United States",
+    "Principal Product Manager, Payments | Remote - United States",
+    "Sr Product Manager | Foster City, California, United States",
+    "Sr Product Manager, AI Platform | Foster City, California, United States"
+   ]
   }
  ],
  "manual": [
   {
-   "name": "Jar",
-   "segment": "Startup",
-   "domain": "Savings, digital gold",
-   "careers": "https://www.myjar.app/"
+   "name": "ANZ",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22ANZ%22+careers+product+manager+India"
   },
   {
-   "name": "Upstox",
+   "name": "Axis Bank",
+   "segment": "Large",
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Axis+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Bandhan Bank",
    "segment": "Mid-size",
-   "domain": "Broking, wealth",
-   "careers": "https://upstox.com/careers/"
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Bandhan+Bank%22+careers+product+manager+India"
   },
   {
-   "name": "PayU",
+   "name": "Bank of America",
    "segment": "Large",
-   "domain": "Payments, lending",
-   "careers": "https://corporate.payu.com/careers/"
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Bank+of+America%22+careers+product+manager+India"
   },
   {
-   "name": "Setu",
-   "segment": "Startup",
-   "domain": "Banking APIs",
-   "careers": "https://setu.co/careers"
-  },
-  {
-   "name": "PhonePe",
+   "name": "Bank of Baroda",
    "segment": "Large",
-   "domain": "Payments, UPI",
-   "careers": "https://www.phonepe.com/careers/"
-  },
-  {
-   "name": "Aspire",
-   "segment": "Mid-size",
-   "domain": "SME banking",
-   "careers": "https://aspireapp.com/careers"
-  },
-  {
-   "name": "Checkout.com",
-   "segment": "Mid-size",
-   "domain": "Payments",
-   "careers": "https://www.checkout.com/careers"
-  },
-  {
-   "name": "Deel",
-   "segment": "Mid-size",
-   "domain": "Global payroll",
-   "careers": "https://www.deel.com/careers/"
-  },
-  {
-   "name": "Visa",
-   "segment": "Large",
-   "domain": "Card network",
-   "careers": "https://corporate.visa.com/en/jobs/"
-  },
-  {
-   "name": "JPMorgan Chase",
-   "segment": "Large",
-   "domain": "Bank (search 'Product Associate')",
-   "careers": "https://careers.jpmorgan.com/"
-  },
-  {
-   "name": "Goldman Sachs",
-   "segment": "Large",
-   "domain": "Bank (search 'Product Management Associate')",
-   "careers": "https://higher.gs.com/"
-  },
-  {
-   "name": "American Express",
-   "segment": "Large",
-   "domain": "Cards",
-   "careers": "https://www.americanexpress.com/en-us/careers/"
+   "domain": "Public sector bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Bank+of+Baroda%22+careers+product+manager+India"
   },
   {
    "name": "Barclays",
    "segment": "Large",
    "domain": "Bank",
+   "category": "Bank",
    "careers": "https://search.jobs.barclays/"
   },
   {
-   "name": "HSBC",
+   "name": "BNP Paribas",
    "segment": "Large",
-   "domain": "Bank",
-   "careers": "https://portal.careers.hsbc.com/careers"
-  },
-  {
-   "name": "Wells Fargo",
-   "segment": "Large",
-   "domain": "Bank",
-   "careers": "https://www.wellsfargojobs.com/"
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22BNP+Paribas%22+careers+product+manager+India"
   },
   {
    "name": "BNY",
    "segment": "Large",
    "domain": "Bank, custody",
+   "category": "Bank",
    "careers": "https://www.bny.com/corporate/global/en/careers.html"
   },
   {
-   "name": "TIAA",
+   "name": "Canara Bank",
    "segment": "Large",
-   "domain": "Retirement, asset management",
-   "careers": "https://careers.tiaa.org/"
+   "domain": "Public sector bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Canara+Bank%22+careers+product+manager+India"
   },
   {
-   "name": "Western Union",
+   "name": "Capital One",
    "segment": "Large",
-   "domain": "Cross-border payments",
-   "careers": "https://careers.westernunion.com/"
+   "domain": "Cards, bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Capital+One%22+careers+product+manager+India"
   },
   {
-   "name": "Mizuho",
+   "name": "Commonwealth Bank",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Commonwealth+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "CSB Bank",
+   "segment": "Mid-size",
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22CSB+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "DBS Bank",
+   "segment": "Large",
+   "domain": "Digital bank (India + global)",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22DBS+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Federal Bank",
+   "segment": "Large",
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Federal+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Goldman Sachs",
+   "segment": "Large",
+   "domain": "Bank (search 'Product Management Associate')",
+   "category": "Bank",
+   "careers": "https://higher.gs.com/"
+  },
+  {
+   "name": "HDFC Bank",
+   "segment": "Large",
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22HDFC+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "HSBC",
    "segment": "Large",
    "domain": "Bank",
-   "careers": "https://www.mizuhogroup.com/careers"
-  },
-  {
-   "name": "StoneX",
-   "segment": "Large",
-   "domain": "Capital markets",
-   "careers": "https://www.stonex.com/en/careers/"
-  },
-  {
-   "name": "Optiver",
-   "segment": "Large",
-   "domain": "Trading",
-   "careers": "https://optiver.com/working-at-optiver/career-opportunities/"
-  },
-  {
-   "name": "Morgan Stanley",
-   "segment": "Large",
-   "domain": "Bank",
-   "careers": "https://www.morganstanley.com/careers"
-  },
-  {
-   "name": "Standard Chartered",
-   "segment": "Large",
-   "domain": "Bank",
-   "careers": "https://www.sc.com/en/careers/"
-  },
-  {
-   "name": "Worldline",
-   "segment": "Large",
-   "domain": "Payments",
-   "careers": "https://jobs.worldline.com/"
-  },
-  {
-   "name": "Global Payments",
-   "segment": "Large",
-   "domain": "Payments",
-   "careers": "https://jobs.globalpayments.com/"
-  },
-  {
-   "name": "FIS",
-   "segment": "Large",
-   "domain": "Banking & payments tech",
-   "careers": "https://careers.fisglobal.com/"
-  },
-  {
-   "name": "Wise",
-   "segment": "Large",
-   "domain": "Cross-border payments",
-   "careers": "https://wise.jobs/"
-  },
-  {
-   "name": "Revolut",
-   "segment": "Large",
-   "domain": "Neobank",
-   "careers": "https://www.revolut.com/careers/"
-  },
-  {
-   "name": "Kotak Mahindra Bank",
-   "segment": "Large",
-   "domain": "Bank",
-   "careers": "https://www.kotak.com/en/careers.html"
+   "category": "Bank",
+   "careers": "https://portal.careers.hsbc.com/careers"
   },
   {
    "name": "ICICI Bank",
    "segment": "Large",
    "domain": "Bank",
+   "category": "Bank",
    "careers": "https://www.icicicareers.com/"
   },
   {
-   "name": "Juspay",
-   "segment": "Mid-size",
-   "domain": "Payments",
-   "careers": "https://juspay.io/careers"
-  },
-  {
-   "name": "Cashfree Payments",
-   "segment": "Mid-size",
-   "domain": "Payments",
-   "careers": "https://careers.kula.ai/cashfree"
-  },
-  {
-   "name": "slice",
-   "segment": "Mid-size",
-   "domain": "Banking, UPI credit",
-   "careers": "https://careers.kula.ai/slice"
-  },
-  {
-   "name": "Navi",
-   "segment": "Mid-size",
-   "domain": "Lending, UPI",
-   "careers": "https://navi.com/careers"
-  },
-  {
-   "name": "Pine Labs",
+   "name": "IDFC FIRST Bank",
    "segment": "Large",
-   "domain": "Merchant payments",
-   "careers": "https://www.pinelabs.com/careers"
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22IDFC+FIRST+Bank%22+careers+product+manager+India"
   },
   {
-   "name": "MobiKwik",
-   "segment": "Mid-size",
-   "domain": "Payments, lending",
-   "careers": "https://www.mobikwik.com/careers"
-  },
-  {
-   "name": "BharatPe",
-   "segment": "Mid-size",
-   "domain": "Merchant payments",
-   "careers": "https://bharatpe.com/careers"
-  },
-  {
-   "name": "INDmoney",
-   "segment": "Mid-size",
-   "domain": "Wealth",
-   "careers": "https://www.indmoney.com/careers"
-  },
-  {
-   "name": "smallcase",
-   "segment": "Mid-size",
-   "domain": "Wealth",
-   "careers": "https://www.smallcase.com/careers"
-  },
-  {
-   "name": "Zerodha",
+   "name": "IndusInd Bank",
    "segment": "Large",
-   "domain": "Broking",
-   "careers": "https://zerodha.com/careers"
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22IndusInd+Bank%22+careers+product+manager+India"
   },
   {
-   "name": "Dhan",
-   "segment": "Mid-size",
-   "domain": "Broking (applications to careers@dhan.co)",
-   "careers": "https://dhan.co/careers"
-  },
-  {
-   "name": "Angel One",
+   "name": "JPMorgan Chase",
    "segment": "Large",
-   "domain": "Broking",
-   "careers": "https://www.angelone.in/careers"
+   "domain": "Bank (search 'Product Associate')",
+   "category": "Bank",
+   "careers": "https://careers.jpmorgan.com/"
   },
   {
-   "name": "Jupiter",
+   "name": "Karnataka Bank",
+   "segment": "Mid-size",
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Karnataka+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Kotak Mahindra Bank",
+   "segment": "Large",
+   "domain": "Bank",
+   "category": "Bank",
+   "careers": "https://www.kotak.com/en/careers.html"
+  },
+  {
+   "name": "Lloyds Banking Group",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Lloyds+Banking+Group%22+careers+product+manager+India"
+  },
+  {
+   "name": "Macquarie",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Macquarie%22+careers+product+manager+India"
+  },
+  {
+   "name": "Mizuho",
+   "segment": "Large",
+   "domain": "Bank",
+   "category": "Bank",
+   "careers": "https://www.mizuhogroup.com/careers"
+  },
+  {
+   "name": "Morgan Stanley",
+   "segment": "Large",
+   "domain": "Bank",
+   "category": "Bank",
+   "careers": "https://www.morganstanley.com/careers"
+  },
+  {
+   "name": "MUFG",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22MUFG%22+careers+product+manager+India"
+  },
+  {
+   "name": "NatWest Group",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22NatWest+Group%22+careers+product+manager+India"
+  },
+  {
+   "name": "Nomura",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Nomura%22+careers+product+manager+India"
+  },
+  {
+   "name": "PNC",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22PNC%22+careers+product+manager+India"
+  },
+  {
+   "name": "Principal Financial Group",
+   "segment": "Large",
+   "domain": "Retirement, asset management",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Principal+Financial+Group%22+careers+product+manager+India"
+  },
+  {
+   "name": "Punjab National Bank",
+   "segment": "Large",
+   "domain": "Public sector bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Punjab+National+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "RBL Bank",
+   "segment": "Mid-size",
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22RBL+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "SMBC",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22SMBC%22+careers+product+manager+India"
+  },
+  {
+   "name": "Societe Generale",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Societe+Generale%22+careers+product+manager+India"
+  },
+  {
+   "name": "South Indian Bank",
+   "segment": "Mid-size",
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22South+Indian+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Standard Chartered",
+   "segment": "Large",
+   "domain": "Bank",
+   "category": "Bank",
+   "careers": "https://www.sc.com/en/careers/"
+  },
+  {
+   "name": "State Bank of India",
+   "segment": "Large",
+   "domain": "Public sector bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22State+Bank+of+India%22+careers+product+manager+India"
+  },
+  {
+   "name": "Synchrony",
+   "segment": "Large",
+   "domain": "Consumer finance",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Synchrony%22+careers+product+manager+India"
+  },
+  {
+   "name": "TIAA",
+   "segment": "Large",
+   "domain": "Retirement, asset management",
+   "category": "Bank",
+   "careers": "https://careers.tiaa.org/"
+  },
+  {
+   "name": "Truist",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Truist%22+careers+product+manager+India"
+  },
+  {
+   "name": "UBS",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22UBS%22+careers+product+manager+India"
+  },
+  {
+   "name": "Union Bank of India",
+   "segment": "Large",
+   "domain": "Public sector bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Union+Bank+of+India%22+careers+product+manager+India"
+  },
+  {
+   "name": "US Bank",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22US+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Wells Fargo",
+   "segment": "Large",
+   "domain": "Bank",
+   "category": "Bank",
+   "careers": "https://www.wellsfargojobs.com/"
+  },
+  {
+   "name": "Westpac",
+   "segment": "Large",
+   "domain": "Global bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Westpac%22+careers+product+manager+India"
+  },
+  {
+   "name": "Yes Bank",
+   "segment": "Large",
+   "domain": "Private bank",
+   "category": "Bank",
+   "careers": "https://www.google.com/search?q=%22Yes+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Backbase",
+   "segment": "Mid-size",
+   "domain": "Digital banking",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Backbase%22+careers+product+manager+India"
+  },
+  {
+   "name": "Card91",
    "segment": "Startup",
-   "domain": "Neobank",
-   "careers": "https://jupiter.money/careers/"
+   "domain": "Card infra",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Card91%22+careers+product+manager+India"
   },
   {
-   "name": "Easebuzz (Pune)",
-   "segment": "Mid-size",
-   "domain": "Payments",
-   "careers": "https://easebuzz.hire.trakstar.com/"
+   "name": "Decentro",
+   "segment": "Startup",
+   "domain": "Banking APIs",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Decentro%22+careers+product+manager+India"
   },
   {
    "name": "Falcon",
    "segment": "Startup",
    "domain": "Banking tech",
+   "category": "Banking tech",
    "careers": "https://falcon.keka.com/careers"
   },
   {
-   "name": "Signzy",
+   "name": "Finastra",
+   "segment": "Large",
+   "domain": "Banking software",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Finastra%22+careers+product+manager+India"
+  },
+  {
+   "name": "Hyperface",
    "segment": "Startup",
-   "domain": "KYC, onboarding",
-   "careers": "https://signzy.keka.com/careers"
+   "domain": "Card infra",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Hyperface%22+careers+product+manager+India"
   },
   {
-   "name": "Airpay",
-   "segment": "Mid-size",
-   "domain": "Payments",
-   "careers": "https://airpay.keka.com/careers"
+   "name": "Infosys Finacle",
+   "segment": "Large",
+   "domain": "Core banking",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Infosys+Finacle%22+careers+product+manager+India"
   },
   {
-   "name": "Open",
-   "segment": "Startup",
-   "domain": "SME banking",
-   "careers": "https://openfinancial.keka.com/careers"
+   "name": "Intellect Design Arena",
+   "segment": "Large",
+   "domain": "Banking software",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Intellect+Design+Arena%22+careers+product+manager+India"
   },
   {
-   "name": "IDfy",
-   "segment": "Mid-size",
-   "domain": "KYC, risk",
-   "careers": "https://www.idfy.com/careers/"
+   "name": "Jack Henry",
+   "segment": "Large",
+   "domain": "Banking tech",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Jack+Henry%22+careers+product+manager+India"
   },
   {
    "name": "M2P Fintech",
    "segment": "Mid-size",
    "domain": "Banking tech",
+   "category": "Banking tech",
    "careers": "https://m2pfintech.com/careers/"
   },
   {
-   "name": "HyperVerge",
-   "segment": "Startup",
-   "domain": "KYC, identity",
-   "careers": "https://hyperverge.co/careers/"
-  },
-  {
-   "name": "Leegality",
-   "segment": "Startup",
-   "domain": "eSign for banks (remote)",
-   "careers": "https://leegality.zohorecruit.in/jobs/careers"
-  },
-  {
-   "name": "Branch International",
+   "name": "Mambu",
    "segment": "Mid-size",
-   "domain": "Lending (remote India)",
-   "careers": "https://branch.co/careers"
+   "domain": "Core banking",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Mambu%22+careers+product+manager+India"
+  },
+  {
+   "name": "Marqeta",
+   "segment": "Large",
+   "domain": "Card issuing",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Marqeta%22+careers+product+manager+India"
+  },
+  {
+   "name": "nCino",
+   "segment": "Large",
+   "domain": "Banking cloud",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22nCino%22+careers+product+manager+India"
+  },
+  {
+   "name": "Neokred",
+   "segment": "Startup",
+   "domain": "Banking infra",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Neokred%22+careers+product+manager+India"
+  },
+  {
+   "name": "Nucleus Software",
+   "segment": "Mid-size",
+   "domain": "Lending software",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Nucleus+Software%22+careers+product+manager+India"
   },
   {
    "name": "Perfios",
    "segment": "Mid-size",
    "domain": "Credit data",
+   "category": "Banking tech",
    "careers": "https://www.perfios.com/careers"
+  },
+  {
+   "name": "Pismo",
+   "segment": "Mid-size",
+   "domain": "Core banking (Visa)",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Pismo%22+careers+product+manager+India"
+  },
+  {
+   "name": "Q2",
+   "segment": "Large",
+   "domain": "Digital banking",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Q2%22+careers+product+manager+India"
+  },
+  {
+   "name": "Setu",
+   "segment": "Startup",
+   "domain": "Banking APIs",
+   "category": "Banking tech",
+   "careers": "https://setu.co/careers"
+  },
+  {
+   "name": "Solaris",
+   "segment": "Mid-size",
+   "domain": "Banking as a service",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Solaris%22+careers+product+manager+India"
+  },
+  {
+   "name": "Temenos",
+   "segment": "Large",
+   "domain": "Core banking",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Temenos%22+careers+product+manager+India"
+  },
+  {
+   "name": "Thredd",
+   "segment": "Mid-size",
+   "domain": "Card processing",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Thredd%22+careers+product+manager+India"
+  },
+  {
+   "name": "Tink",
+   "segment": "Mid-size",
+   "domain": "Open banking",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Tink%22+careers+product+manager+India"
+  },
+  {
+   "name": "Unit",
+   "segment": "Startup",
+   "domain": "Banking as a service",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Unit%22+careers+product+manager+India"
+  },
+  {
+   "name": "Yap",
+   "segment": "Startup",
+   "domain": "Card infra",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Yap%22+careers+product+manager+India"
+  },
+  {
+   "name": "Zafin",
+   "segment": "Mid-size",
+   "domain": "Banking pricing",
+   "category": "Banking tech",
+   "careers": "https://www.google.com/search?q=%22Zafin%22+careers+product+manager+India"
+  },
+  {
+   "name": "Anchorage Digital",
+   "segment": "Mid-size",
+   "domain": "Custody",
+   "category": "Crypto",
+   "careers": "https://www.google.com/search?q=%22Anchorage+Digital%22+careers+product+manager+India"
+  },
+  {
+   "name": "CoinDCX",
+   "segment": "Mid-size",
+   "domain": "Crypto exchange",
+   "category": "Crypto",
+   "careers": "https://www.google.com/search?q=%22CoinDCX%22+careers+product+manager+India"
+  },
+  {
+   "name": "CoinSwitch",
+   "segment": "Mid-size",
+   "domain": "Crypto exchange",
+   "category": "Crypto",
+   "careers": "https://www.google.com/search?q=%22CoinSwitch%22+careers+product+manager+India"
+  },
+  {
+   "name": "Mudrex",
+   "segment": "Startup",
+   "domain": "Crypto investing",
+   "category": "Crypto",
+   "careers": "https://www.google.com/search?q=%22Mudrex%22+careers+product+manager+India"
+  },
+  {
+   "name": "Polygon",
+   "segment": "Mid-size",
+   "domain": "Blockchain",
+   "category": "Crypto",
+   "careers": "https://www.google.com/search?q=%22Polygon%22+careers+product+manager+India"
+  },
+  {
+   "name": "Transak",
+   "segment": "Startup",
+   "domain": "Crypto payments",
+   "category": "Crypto",
+   "careers": "https://www.google.com/search?q=%22Transak%22+careers+product+manager+India"
+  },
+  {
+   "name": "ZebPay",
+   "segment": "Startup",
+   "domain": "Crypto exchange",
+   "category": "Crypto",
+   "careers": "https://www.google.com/search?q=%22ZebPay%22+careers+product+manager+India"
+  },
+  {
+   "name": "Acko",
+   "segment": "Mid-size",
+   "domain": "Digital insurance",
+   "category": "Insurtech",
+   "careers": "https://www.google.com/search?q=%22Acko%22+careers+product+manager+India"
+  },
+  {
+   "name": "Digit Insurance",
+   "segment": "Large",
+   "domain": "Digital insurance",
+   "category": "Insurtech",
+   "careers": "https://www.google.com/search?q=%22Digit+Insurance%22+careers+product+manager+India"
+  },
+  {
+   "name": "Ditto Insurance",
+   "segment": "Startup",
+   "domain": "Insurance advisory",
+   "category": "Insurtech",
+   "careers": "https://www.google.com/search?q=%22Ditto+Insurance%22+careers+product+manager+India"
+  },
+  {
+   "name": "InsuranceDekho",
+   "segment": "Mid-size",
+   "domain": "Insurance marketplace",
+   "category": "Insurtech",
+   "careers": "https://www.google.com/search?q=%22InsuranceDekho%22+careers+product+manager+India"
+  },
+  {
+   "name": "Onsurity",
+   "segment": "Startup",
+   "domain": "Group health",
+   "category": "Insurtech",
+   "careers": "https://www.google.com/search?q=%22Onsurity%22+careers+product+manager+India"
+  },
+  {
+   "name": "Plum",
+   "segment": "Startup",
+   "domain": "Group health",
+   "category": "Insurtech",
+   "careers": "https://www.google.com/search?q=%22Plum%22+careers+product+manager+India"
+  },
+  {
+   "name": "Policybazaar",
+   "segment": "Large",
+   "domain": "Insurance marketplace",
+   "category": "Insurtech",
+   "careers": "https://www.google.com/search?q=%22Policybazaar%22+careers+product+manager+India"
+  },
+  {
+   "name": "RenewBuy",
+   "segment": "Mid-size",
+   "domain": "Insurance distribution",
+   "category": "Insurtech",
+   "careers": "https://www.google.com/search?q=%22RenewBuy%22+careers+product+manager+India"
+  },
+  {
+   "name": "CAMS",
+   "segment": "Large",
+   "domain": "Fund registrar",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22CAMS%22+careers+product+manager+India"
+  },
+  {
+   "name": "CDSL",
+   "segment": "Large",
+   "domain": "Depository",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22CDSL%22+careers+product+manager+India"
+  },
+  {
+   "name": "Chainalysis",
+   "segment": "Mid-size",
+   "domain": "Crypto compliance",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Chainalysis%22+careers+product+manager+India"
+  },
+  {
+   "name": "CRIF High Mark",
+   "segment": "Mid-size",
+   "domain": "Credit bureau",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22CRIF+High+Mark%22+careers+product+manager+India"
+  },
+  {
+   "name": "Crisil",
+   "segment": "Large",
+   "domain": "Ratings, analytics",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Crisil%22+careers+product+manager+India"
+  },
+  {
+   "name": "Digio",
+   "segment": "Startup",
+   "domain": "eSign, KYC",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Digio%22+careers+product+manager+India"
+  },
+  {
+   "name": "Featurespace",
+   "segment": "Mid-size",
+   "domain": "Fraud",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Featurespace%22+careers+product+manager+India"
+  },
+  {
+   "name": "Finvu",
+   "segment": "Startup",
+   "domain": "Account aggregator",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Finvu%22+careers+product+manager+India"
+  },
+  {
+   "name": "Hawk AI",
+   "segment": "Startup",
+   "domain": "AML",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Hawk+AI%22+careers+product+manager+India"
+  },
+  {
+   "name": "HyperVerge",
+   "segment": "Startup",
+   "domain": "KYC, identity",
+   "category": "KYC & RegTech",
+   "careers": "https://hyperverge.co/careers/"
+  },
+  {
+   "name": "IDfy",
+   "segment": "Mid-size",
+   "domain": "KYC, risk",
+   "category": "KYC & RegTech",
+   "careers": "https://www.idfy.com/careers/"
+  },
+  {
+   "name": "KFintech",
+   "segment": "Large",
+   "domain": "Fund registrar",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22KFintech%22+careers+product+manager+India"
+  },
+  {
+   "name": "Leegality",
+   "segment": "Startup",
+   "domain": "eSign for banks (remote)",
+   "category": "KYC & RegTech",
+   "careers": "https://leegality.zohorecruit.in/jobs/careers"
+  },
+  {
+   "name": "Moody's",
+   "segment": "Large",
+   "domain": "Ratings, risk",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Moody%27s%22+careers+product+manager+India"
+  },
+  {
+   "name": "NSDL",
+   "segment": "Large",
+   "domain": "Depository",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22NSDL%22+careers+product+manager+India"
+  },
+  {
+   "name": "OneMoney",
+   "segment": "Startup",
+   "domain": "Account aggregator",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22OneMoney%22+careers+product+manager+India"
+  },
+  {
+   "name": "Onfido",
+   "segment": "Mid-size",
+   "domain": "KYC",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Onfido%22+careers+product+manager+India"
+  },
+  {
+   "name": "Protean eGov",
+   "segment": "Large",
+   "domain": "Identity, tax infra",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Protean+eGov%22+careers+product+manager+India"
+  },
+  {
+   "name": "S&P Global",
+   "segment": "Large",
+   "domain": "Ratings, data",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22S%26P+Global%22+careers+product+manager+India"
+  },
+  {
+   "name": "Signzy",
+   "segment": "Startup",
+   "domain": "KYC, onboarding",
+   "category": "KYC & RegTech",
+   "careers": "https://signzy.keka.com/careers"
+  },
+  {
+   "name": "Sumsub",
+   "segment": "Mid-size",
+   "domain": "KYC",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Sumsub%22+careers+product+manager+India"
+  },
+  {
+   "name": "Tartan",
+   "segment": "Startup",
+   "domain": "Data APIs",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Tartan%22+careers+product+manager+India"
+  },
+  {
+   "name": "TransUnion CIBIL",
+   "segment": "Large",
+   "domain": "Credit bureau",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22TransUnion+CIBIL%22+careers+product+manager+India"
+  },
+  {
+   "name": "Unit21",
+   "segment": "Startup",
+   "domain": "Fraud, AML",
+   "category": "KYC & RegTech",
+   "careers": "https://www.google.com/search?q=%22Unit21%22+careers+product+manager+India"
+  },
+  {
+   "name": "Aditya Birla Capital",
+   "segment": "Large",
+   "domain": "Financial services",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Aditya+Birla+Capital%22+careers+product+manager+India"
+  },
+  {
+   "name": "Avanse",
+   "segment": "Mid-size",
+   "domain": "Education loans",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Avanse%22+careers+product+manager+India"
+  },
+  {
+   "name": "Aye Finance",
+   "segment": "Mid-size",
+   "domain": "SME lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Aye+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "Bajaj Finance",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Bajaj+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "Bajaj Finserv",
+   "segment": "Large",
+   "domain": "Financial services",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Bajaj+Finserv%22+careers+product+manager+India"
+  },
+  {
+   "name": "Branch International",
+   "segment": "Mid-size",
+   "domain": "Lending (remote India)",
+   "category": "Lending",
+   "careers": "https://branch.co/careers"
+  },
+  {
+   "name": "C2FO",
+   "segment": "Mid-size",
+   "domain": "Working capital",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22C2FO%22+careers+product+manager+India"
+  },
+  {
+   "name": "CASHe",
+   "segment": "Startup",
+   "domain": "Consumer lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22CASHe%22+careers+product+manager+India"
+  },
+  {
+   "name": "Cholamandalam Finance",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Cholamandalam+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "Clix Capital",
+   "segment": "Mid-size",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Clix+Capital%22+careers+product+manager+India"
   },
   {
    "name": "Credgenics",
    "segment": "Startup",
    "domain": "Collections",
+   "category": "Lending",
    "careers": "https://www.credgenics.com/careers"
+  },
+  {
+   "name": "Credila",
+   "segment": "Mid-size",
+   "domain": "Education loans",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Credila%22+careers+product+manager+India"
+  },
+  {
+   "name": "Fibe",
+   "segment": "Mid-size",
+   "domain": "Consumer lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Fibe%22+careers+product+manager+India"
+  },
+  {
+   "name": "FinBox",
+   "segment": "Startup",
+   "domain": "Lending infra",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22FinBox%22+careers+product+manager+India"
+  },
+  {
+   "name": "FlexiLoans",
+   "segment": "Startup",
+   "domain": "SME lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22FlexiLoans%22+careers+product+manager+India"
+  },
+  {
+   "name": "Hero FinCorp",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Hero+FinCorp%22+careers+product+manager+India"
+  },
+  {
+   "name": "IIFL Finance",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22IIFL+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "indiagold",
+   "segment": "Startup",
+   "domain": "Gold loans",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22indiagold%22+careers+product+manager+India"
+  },
+  {
+   "name": "Indifi",
+   "segment": "Startup",
+   "domain": "SME lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Indifi%22+careers+product+manager+India"
+  },
+  {
+   "name": "Kinara Capital",
+   "segment": "Mid-size",
+   "domain": "SME lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Kinara+Capital%22+careers+product+manager+India"
+  },
+  {
+   "name": "Kissht",
+   "segment": "Mid-size",
+   "domain": "Consumer lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Kissht%22+careers+product+manager+India"
+  },
+  {
+   "name": "KreditBee",
+   "segment": "Mid-size",
+   "domain": "Consumer lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22KreditBee%22+careers+product+manager+India"
+  },
+  {
+   "name": "L&T Finance",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22L%26T+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "LendingClub",
+   "segment": "Large",
+   "domain": "Consumer lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22LendingClub%22+careers+product+manager+India"
+  },
+  {
+   "name": "Lentra",
+   "segment": "Startup",
+   "domain": "Lending infra",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Lentra%22+careers+product+manager+India"
+  },
+  {
+   "name": "M1xchange",
+   "segment": "Startup",
+   "domain": "TReDS",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22M1xchange%22+careers+product+manager+India"
+  },
+  {
+   "name": "Mahindra Finance",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Mahindra+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "Moneyview",
+   "segment": "Mid-size",
+   "domain": "Consumer lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Moneyview%22+careers+product+manager+India"
+  },
+  {
+   "name": "mPokket",
+   "segment": "Startup",
+   "domain": "Student lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22mPokket%22+careers+product+manager+India"
+  },
+  {
+   "name": "Muthoot Finance",
+   "segment": "Large",
+   "domain": "Gold loans",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Muthoot+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "Navi",
+   "segment": "Mid-size",
+   "domain": "Lending, UPI",
+   "category": "Lending",
+   "careers": "https://navi.com/careers"
+  },
+  {
+   "name": "Northern Arc",
+   "segment": "Mid-size",
+   "domain": "Debt platform",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Northern+Arc%22+careers+product+manager+India"
+  },
+  {
+   "name": "Piramal Finance",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Piramal+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "Poonawalla Fincorp",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Poonawalla+Fincorp%22+careers+product+manager+India"
+  },
+  {
+   "name": "Prefr",
+   "segment": "Startup",
+   "domain": "Consumer lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Prefr%22+careers+product+manager+India"
   },
   {
    "name": "Rupeek",
    "segment": "Startup",
    "domain": "Gold loans",
+   "category": "Lending",
    "careers": "https://rupeek.com/careers"
   },
   {
-   "name": "Tap Invest",
+   "name": "Scienaptic",
    "segment": "Startup",
-   "domain": "Fixed income",
-   "careers": "https://www.tapinvest.in/careers"
+   "domain": "Credit decisioning",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Scienaptic%22+careers+product+manager+India"
+  },
+  {
+   "name": "Shriram Finance",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Shriram+Finance%22+careers+product+manager+India"
+  },
+  {
+   "name": "SMFG India Credit",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22SMFG+India+Credit%22+careers+product+manager+India"
+  },
+  {
+   "name": "Spocto",
+   "segment": "Startup",
+   "domain": "Collections",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Spocto%22+careers+product+manager+India"
+  },
+  {
+   "name": "Stashfin",
+   "segment": "Mid-size",
+   "domain": "Consumer lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Stashfin%22+careers+product+manager+India"
+  },
+  {
+   "name": "Tata Capital",
+   "segment": "Large",
+   "domain": "NBFC",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Tata+Capital%22+careers+product+manager+India"
+  },
+  {
+   "name": "Ugro Capital",
+   "segment": "Mid-size",
+   "domain": "SME lending",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Ugro+Capital%22+careers+product+manager+India"
+  },
+  {
+   "name": "Vayana",
+   "segment": "Startup",
+   "domain": "Supply chain finance",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Vayana%22+careers+product+manager+India"
+  },
+  {
+   "name": "Vivriti Capital",
+   "segment": "Mid-size",
+   "domain": "Debt platform",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Vivriti+Capital%22+careers+product+manager+India"
+  },
+  {
+   "name": "Yubi",
+   "segment": "Mid-size",
+   "domain": "Debt markets",
+   "category": "Lending",
+   "careers": "https://www.google.com/search?q=%22Yubi%22+careers+product+manager+India"
+  },
+  {
+   "name": "Airpay",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://airpay.keka.com/careers"
+  },
+  {
+   "name": "American Express",
+   "segment": "Large",
+   "domain": "Cards",
+   "category": "Payments",
+   "careers": "https://www.americanexpress.com/en-us/careers/"
+  },
+  {
+   "name": "Aspire",
+   "segment": "Mid-size",
+   "domain": "SME banking",
+   "category": "Payments",
+   "careers": "https://aspireapp.com/careers"
+  },
+  {
+   "name": "Atome",
+   "segment": "Mid-size",
+   "domain": "BNPL",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Atome%22+careers+product+manager+India"
+  },
+  {
+   "name": "BharatPe",
+   "segment": "Mid-size",
+   "domain": "Merchant payments",
+   "category": "Payments",
+   "careers": "https://bharatpe.com/careers"
+  },
+  {
+   "name": "Bill.com",
+   "segment": "Large",
+   "domain": "AP/AR",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Bill.com%22+careers+product+manager+India"
+  },
+  {
+   "name": "BillDesk",
+   "segment": "Large",
+   "domain": "Bill payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22BillDesk%22+careers+product+manager+India"
+  },
+  {
+   "name": "Cashfree",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://careers.kula.ai/cashfree"
+  },
+  {
+   "name": "Chargebee",
+   "segment": "Mid-size",
+   "domain": "Billing",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Chargebee%22+careers+product+manager+India"
+  },
+  {
+   "name": "Checkout.com",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://www.checkout.com/careers"
+  },
+  {
+   "name": "Chipper Cash",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Chipper+Cash%22+careers+product+manager+India"
+  },
+  {
+   "name": "Deel",
+   "segment": "Mid-size",
+   "domain": "Global payroll",
+   "category": "Payments",
+   "careers": "https://www.deel.com/careers/"
+  },
+  {
+   "name": "dLocal",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22dLocal%22+careers+product+manager+India"
+  },
+  {
+   "name": "Easebuzz",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://easebuzz.hire.trakstar.com/"
+  },
+  {
+   "name": "Eko",
+   "segment": "Startup",
+   "domain": "Assisted payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Eko%22+careers+product+manager+India"
+  },
+  {
+   "name": "EnKash",
+   "segment": "Startup",
+   "domain": "Corporate cards",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22EnKash%22+careers+product+manager+India"
+  },
+  {
+   "name": "FIS",
+   "segment": "Large",
+   "domain": "Banking & payments tech",
+   "category": "Payments",
+   "careers": "https://careers.fisglobal.com/"
+  },
+  {
+   "name": "Flutterwave",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Flutterwave%22+careers+product+manager+India"
+  },
+  {
+   "name": "Flywire",
+   "segment": "Large",
+   "domain": "Cross-border payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Flywire%22+careers+product+manager+India"
+  },
+  {
+   "name": "Freo",
+   "segment": "Startup",
+   "domain": "Neobank",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Freo%22+careers+product+manager+India"
+  },
+  {
+   "name": "Global Payments",
+   "segment": "Large",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://jobs.globalpayments.com/"
+  },
+  {
+   "name": "Infibeam Avenues",
+   "segment": "Large",
+   "domain": "CCAvenue",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Infibeam+Avenues%22+careers+product+manager+India"
+  },
+  {
+   "name": "Innoviti",
+   "segment": "Startup",
+   "domain": "Merchant payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Innoviti%22+careers+product+manager+India"
+  },
+  {
+   "name": "Instamojo",
+   "segment": "Startup",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Instamojo%22+careers+product+manager+India"
+  },
+  {
+   "name": "Jar",
+   "segment": "Startup",
+   "domain": "Savings, digital gold",
+   "category": "Payments",
+   "careers": "https://www.myjar.app/"
+  },
+  {
+   "name": "Junio",
+   "segment": "Startup",
+   "domain": "Teen payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Junio%22+careers+product+manager+India"
+  },
+  {
+   "name": "Jupiter Money",
+   "segment": "Startup",
+   "domain": "Neobank",
+   "category": "Payments",
+   "careers": "https://jupiter.money/careers/"
+  },
+  {
+   "name": "Juspay",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://juspay.io/careers"
+  },
+  {
+   "name": "Karbon Card",
+   "segment": "Startup",
+   "domain": "Corporate cards",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Karbon+Card%22+careers+product+manager+India"
+  },
+  {
+   "name": "Khatabook",
+   "segment": "Mid-size",
+   "domain": "SME tools",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Khatabook%22+careers+product+manager+India"
+  },
+  {
+   "name": "Kiwi",
+   "segment": "Startup",
+   "domain": "UPI credit",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Kiwi%22+careers+product+manager+India"
+  },
+  {
+   "name": "Klarna",
+   "segment": "Large",
+   "domain": "BNPL",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Klarna%22+careers+product+manager+India"
+  },
+  {
+   "name": "Mintoak",
+   "segment": "Startup",
+   "domain": "Merchant payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Mintoak%22+careers+product+manager+India"
+  },
+  {
+   "name": "MobiKwik",
+   "segment": "Mid-size",
+   "domain": "Payments, lending",
+   "category": "Payments",
+   "careers": "https://www.mobikwik.com/careers"
+  },
+  {
+   "name": "MoneyGram",
+   "segment": "Large",
+   "domain": "Cross-border payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22MoneyGram%22+careers+product+manager+India"
+  },
+  {
+   "name": "Mswipe",
+   "segment": "Mid-size",
+   "domain": "Merchant payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Mswipe%22+careers+product+manager+India"
+  },
+  {
+   "name": "Niyo",
+   "segment": "Startup",
+   "domain": "Neobank",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Niyo%22+careers+product+manager+India"
+  },
+  {
+   "name": "NPCI",
+   "segment": "Large",
+   "domain": "UPI, RuPay",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22NPCI%22+careers+product+manager+India"
+  },
+  {
+   "name": "OkCredit",
+   "segment": "Startup",
+   "domain": "SME tools",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22OkCredit%22+careers+product+manager+India"
+  },
+  {
+   "name": "OneCard",
+   "segment": "Mid-size",
+   "domain": "Credit cards",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22OneCard%22+careers+product+manager+India"
+  },
+  {
+   "name": "Open Financial",
+   "segment": "Startup",
+   "domain": "SME banking",
+   "category": "Payments",
+   "careers": "https://openfinancial.keka.com/careers"
+  },
+  {
+   "name": "Papaya Global",
+   "segment": "Mid-size",
+   "domain": "Global payroll",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Papaya+Global%22+careers+product+manager+India"
+  },
+  {
+   "name": "Payhawk",
+   "segment": "Mid-size",
+   "domain": "Spend management",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Payhawk%22+careers+product+manager+India"
+  },
+  {
+   "name": "PayNearby",
+   "segment": "Mid-size",
+   "domain": "Assisted payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22PayNearby%22+careers+product+manager+India"
+  },
+  {
+   "name": "PayU",
+   "segment": "Large",
+   "domain": "Payments, lending",
+   "category": "Payments",
+   "careers": "https://corporate.payu.com/careers/"
+  },
+  {
+   "name": "PhonePe",
+   "segment": "Large",
+   "domain": "Payments, UPI",
+   "category": "Payments",
+   "careers": "https://www.phonepe.com/careers/"
+  },
+  {
+   "name": "Pine Labs",
+   "segment": "Large",
+   "domain": "Merchant payments",
+   "category": "Payments",
+   "careers": "https://www.pinelabs.com/careers"
+  },
+  {
+   "name": "Rapyd",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Rapyd%22+careers+product+manager+India"
+  },
+  {
+   "name": "Remitly",
+   "segment": "Large",
+   "domain": "Remittances",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Remitly%22+careers+product+manager+India"
+  },
+  {
+   "name": "Remote",
+   "segment": "Mid-size",
+   "domain": "Global payroll",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Remote%22+careers+product+manager+India"
+  },
+  {
+   "name": "Revolut",
+   "segment": "Large",
+   "domain": "Neobank",
+   "category": "Payments",
+   "careers": "https://www.revolut.com/careers/"
+  },
+  {
+   "name": "Rippling",
+   "segment": "Large",
+   "domain": "Payroll, spend",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Rippling%22+careers+product+manager+India"
+  },
+  {
+   "name": "Scapia",
+   "segment": "Startup",
+   "domain": "Travel credit card",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Scapia%22+careers+product+manager+India"
+  },
+  {
+   "name": "Simpl",
+   "segment": "Mid-size",
+   "domain": "BNPL",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Simpl%22+careers+product+manager+India"
+  },
+  {
+   "name": "Skydo",
+   "segment": "Startup",
+   "domain": "Cross-border payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Skydo%22+careers+product+manager+India"
+  },
+  {
+   "name": "slice",
+   "segment": "Mid-size",
+   "domain": "Banking, UPI credit",
+   "category": "Payments",
+   "careers": "https://careers.kula.ai/slice"
+  },
+  {
+   "name": "Snapmint",
+   "segment": "Startup",
+   "domain": "BNPL",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Snapmint%22+careers+product+manager+India"
+  },
+  {
+   "name": "Spendesk",
+   "segment": "Mid-size",
+   "domain": "Spend management",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Spendesk%22+careers+product+manager+India"
+  },
+  {
+   "name": "Spice Money",
+   "segment": "Mid-size",
+   "domain": "Assisted payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Spice+Money%22+careers+product+manager+India"
+  },
+  {
+   "name": "Starling Bank",
+   "segment": "Mid-size",
+   "domain": "Neobank",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Starling+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Tabby",
+   "segment": "Mid-size",
+   "domain": "BNPL",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Tabby%22+careers+product+manager+India"
+  },
+  {
+   "name": "Tazapay",
+   "segment": "Startup",
+   "domain": "Cross-border payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Tazapay%22+careers+product+manager+India"
+  },
+  {
+   "name": "TerraPay",
+   "segment": "Mid-size",
+   "domain": "Cross-border payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22TerraPay%22+careers+product+manager+India"
+  },
+  {
+   "name": "Uni Cards",
+   "segment": "Startup",
+   "domain": "Credit cards",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Uni+Cards%22+careers+product+manager+India"
+  },
+  {
+   "name": "Visa",
+   "segment": "Large",
+   "domain": "Card network",
+   "category": "Payments",
+   "careers": "https://corporate.visa.com/en/jobs/"
+  },
+  {
+   "name": "Volopay",
+   "segment": "Startup",
+   "domain": "Spend management",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Volopay%22+careers+product+manager+India"
+  },
+  {
+   "name": "Vyapar",
+   "segment": "Startup",
+   "domain": "SME tools",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Vyapar%22+careers+product+manager+India"
+  },
+  {
+   "name": "Worldline",
+   "segment": "Large",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://jobs.worldline.com/"
+  },
+  {
+   "name": "Worldpay",
+   "segment": "Large",
+   "domain": "Payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Worldpay%22+careers+product+manager+India"
+  },
+  {
+   "name": "Xflow",
+   "segment": "Startup",
+   "domain": "Cross-border payments",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Xflow%22+careers+product+manager+India"
+  },
+  {
+   "name": "Zaggle",
+   "segment": "Mid-size",
+   "domain": "Spend management",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Zaggle%22+careers+product+manager+India"
+  },
+  {
+   "name": "Zip",
+   "segment": "Mid-size",
+   "domain": "BNPL",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Zip%22+careers+product+manager+India"
+  },
+  {
+   "name": "Zolve",
+   "segment": "Startup",
+   "domain": "Cross-border banking",
+   "category": "Payments",
+   "careers": "https://www.google.com/search?q=%22Zolve%22+careers+product+manager+India"
+  },
+  {
+   "name": "Airtel Payments Bank",
+   "segment": "Large",
+   "domain": "Payments bank",
+   "category": "Payments bank",
+   "careers": "https://www.google.com/search?q=%22Airtel+Payments+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Fino Payments Bank",
+   "segment": "Mid-size",
+   "domain": "Payments bank",
+   "category": "Payments bank",
+   "careers": "https://www.google.com/search?q=%22Fino+Payments+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "India Post Payments Bank",
+   "segment": "Large",
+   "domain": "Payments bank",
+   "category": "Payments bank",
+   "careers": "https://www.google.com/search?q=%22India+Post+Payments+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Jio Payments Bank",
+   "segment": "Mid-size",
+   "domain": "Payments bank",
+   "category": "Payments bank",
+   "careers": "https://www.google.com/search?q=%22Jio+Payments+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "NSDL Payments Bank",
+   "segment": "Mid-size",
+   "domain": "Payments bank",
+   "category": "Payments bank",
+   "careers": "https://www.google.com/search?q=%22NSDL+Payments+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "AU Small Finance Bank",
+   "segment": "Large",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22AU+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Capital Small Finance Bank",
+   "segment": "Mid-size",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22Capital+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Equitas Small Finance Bank",
+   "segment": "Mid-size",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22Equitas+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "ESAF Small Finance Bank",
+   "segment": "Mid-size",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22ESAF+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Jana Small Finance Bank",
+   "segment": "Mid-size",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22Jana+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Shivalik Small Finance Bank",
+   "segment": "Startup",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22Shivalik+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Suryoday Small Finance Bank",
+   "segment": "Mid-size",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22Suryoday+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Ujjivan Small Finance Bank",
+   "segment": "Mid-size",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22Ujjivan+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Unity Small Finance Bank",
+   "segment": "Mid-size",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22Unity+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "Utkarsh Small Finance Bank",
+   "segment": "Mid-size",
+   "domain": "Small finance bank",
+   "category": "Small finance bank",
+   "careers": "https://www.google.com/search?q=%22Utkarsh+Small+Finance+Bank%22+careers+product+manager+India"
+  },
+  {
+   "name": "360 ONE",
+   "segment": "Large",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22360+ONE%22+careers+product+manager+India"
   },
   {
    "name": "50Fin",
    "segment": "Startup",
    "domain": "Loans against securities (careers@50fin.in)",
+   "category": "Wealth & broking",
    "careers": "https://www.50fin.in/"
+  },
+  {
+   "name": "5paisa",
+   "segment": "Mid-size",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%225paisa%22+careers+product+manager+India"
+  },
+  {
+   "name": "Addepar",
+   "segment": "Mid-size",
+   "domain": "Wealth tech",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Addepar%22+careers+product+manager+India"
+  },
+  {
+   "name": "Angel One",
+   "segment": "Large",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://www.angelone.in/careers"
+  },
+  {
+   "name": "BSE",
+   "segment": "Large",
+   "domain": "Stock exchange",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22BSE%22+careers+product+manager+India"
+  },
+  {
+   "name": "Charles Schwab",
+   "segment": "Large",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Charles+Schwab%22+careers+product+manager+India"
+  },
+  {
+   "name": "Clearwater Analytics",
+   "segment": "Mid-size",
+   "domain": "Investment accounting",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Clearwater+Analytics%22+careers+product+manager+India"
+  },
+  {
+   "name": "Dezerv",
+   "segment": "Startup",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Dezerv%22+careers+product+manager+India"
+  },
+  {
+   "name": "Dhan",
+   "segment": "Mid-size",
+   "domain": "Broking (applications to careers@dhan.co)",
+   "category": "Wealth & broking",
+   "careers": "https://dhan.co/careers"
+  },
+  {
+   "name": "Envestnet",
+   "segment": "Large",
+   "domain": "Wealth tech",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Envestnet%22+careers+product+manager+India"
+  },
+  {
+   "name": "ET Money",
+   "segment": "Startup",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22ET+Money%22+careers+product+manager+India"
+  },
+  {
+   "name": "FactSet",
+   "segment": "Large",
+   "domain": "Financial data",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22FactSet%22+careers+product+manager+India"
+  },
+  {
+   "name": "Fidelity Investments",
+   "segment": "Large",
+   "domain": "Asset management",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Fidelity+Investments%22+careers+product+manager+India"
+  },
+  {
+   "name": "Fisdom",
+   "segment": "Startup",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Fisdom%22+careers+product+manager+India"
+  },
+  {
+   "name": "Franklin Templeton",
+   "segment": "Large",
+   "domain": "Asset management",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Franklin+Templeton%22+careers+product+manager+India"
+  },
+  {
+   "name": "Fyers",
+   "segment": "Mid-size",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Fyers%22+careers+product+manager+India"
+  },
+  {
+   "name": "HDFC Securities",
+   "segment": "Large",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22HDFC+Securities%22+careers+product+manager+India"
+  },
+  {
+   "name": "iCapital",
+   "segment": "Mid-size",
+   "domain": "Alternatives",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22iCapital%22+careers+product+manager+India"
+  },
+  {
+   "name": "ICICI Securities",
+   "segment": "Large",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22ICICI+Securities%22+careers+product+manager+India"
+  },
+  {
+   "name": "INDmoney",
+   "segment": "Mid-size",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.indmoney.com/careers"
+  },
+  {
+   "name": "Invesco",
+   "segment": "Large",
+   "domain": "Asset management",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Invesco%22+careers+product+manager+India"
+  },
+  {
+   "name": "Jiraaf",
+   "segment": "Startup",
+   "domain": "Fixed income",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Jiraaf%22+careers+product+manager+India"
+  },
+  {
+   "name": "Kotak Securities",
+   "segment": "Large",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Kotak+Securities%22+careers+product+manager+India"
+  },
+  {
+   "name": "Kuvera",
+   "segment": "Startup",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Kuvera%22+careers+product+manager+India"
+  },
+  {
+   "name": "MCX",
+   "segment": "Large",
+   "domain": "Commodity exchange",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22MCX%22+careers+product+manager+India"
+  },
+  {
+   "name": "Morningstar",
+   "segment": "Large",
+   "domain": "Investment research",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Morningstar%22+careers+product+manager+India"
+  },
+  {
+   "name": "Motilal Oswal",
+   "segment": "Large",
+   "domain": "Broking, wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Motilal+Oswal%22+careers+product+manager+India"
+  },
+  {
+   "name": "MSCI",
+   "segment": "Large",
+   "domain": "Index, analytics",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22MSCI%22+careers+product+manager+India"
+  },
+  {
+   "name": "NSE",
+   "segment": "Large",
+   "domain": "Stock exchange",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22NSE%22+careers+product+manager+India"
+  },
+  {
+   "name": "Nuvama",
+   "segment": "Large",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Nuvama%22+careers+product+manager+India"
+  },
+  {
+   "name": "Optiver",
+   "segment": "Large",
+   "domain": "Trading",
+   "category": "Wealth & broking",
+   "careers": "https://optiver.com/working-at-optiver/career-opportunities/"
+  },
+  {
+   "name": "Paytm Money",
+   "segment": "Mid-size",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Paytm+Money%22+careers+product+manager+India"
+  },
+  {
+   "name": "Scripbox",
+   "segment": "Startup",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Scripbox%22+careers+product+manager+India"
+  },
+  {
+   "name": "Sensibull",
+   "segment": "Startup",
+   "domain": "Trading tools",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Sensibull%22+careers+product+manager+India"
+  },
+  {
+   "name": "smallcase",
+   "segment": "Mid-size",
+   "domain": "Wealth",
+   "category": "Wealth & broking",
+   "careers": "https://www.smallcase.com/careers"
+  },
+  {
+   "name": "SS&C Technologies",
+   "segment": "Large",
+   "domain": "Fund tech",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22SS%26C+Technologies%22+careers+product+manager+India"
+  },
+  {
+   "name": "Stable Money",
+   "segment": "Startup",
+   "domain": "Fixed deposits",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Stable+Money%22+careers+product+manager+India"
+  },
+  {
+   "name": "StoneX",
+   "segment": "Large",
+   "domain": "Capital markets",
+   "category": "Wealth & broking",
+   "careers": "https://www.stonex.com/en/careers/"
+  },
+  {
+   "name": "T. Rowe Price",
+   "segment": "Large",
+   "domain": "Asset management",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22T.+Rowe+Price%22+careers+product+manager+India"
+  },
+  {
+   "name": "Tap Invest",
+   "segment": "Startup",
+   "domain": "Fixed income",
+   "category": "Wealth & broking",
+   "careers": "https://www.tapinvest.in/careers"
+  },
+  {
+   "name": "Univest",
+   "segment": "Startup",
+   "domain": "Investing",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Univest%22+careers+product+manager+India"
+  },
+  {
+   "name": "Vanguard",
+   "segment": "Large",
+   "domain": "Asset management",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Vanguard%22+careers+product+manager+India"
+  },
+  {
+   "name": "Wint Wealth",
+   "segment": "Startup",
+   "domain": "Fixed income",
+   "category": "Wealth & broking",
+   "careers": "https://www.google.com/search?q=%22Wint+Wealth%22+careers+product+manager+India"
+  },
+  {
+   "name": "Zerodha",
+   "segment": "Large",
+   "domain": "Broking",
+   "category": "Wealth & broking",
+   "careers": "https://zerodha.com/careers"
   }
  ]
 }
