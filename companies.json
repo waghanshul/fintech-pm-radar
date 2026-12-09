@@ -63,7 +63,6 @@
   {"name": "Modern Treasury", "ats": "ashby", "slug": "moderntreasury", "segment": "Startup", "domain": "Payments ops"},
   {"name": "Remotive (remote jobs)", "ats": "remotive", "source_label": "Remotive", "segment": "Unknown"},
   {"name": "Remote OK (remote jobs)", "ats": "remoteok", "source_label": "Remote OK", "segment": "Unknown"},
-  {"name": "Adzuna India (all job sites)", "ats": "adzuna", "source_label": "Adzuna", "segment": "Unknown"},
   {"name": "Jar", "ats": "manual", "careers": "https://www.myjar.app/", "segment": "Startup", "domain": "Savings, digital gold"},
   {"name": "Upstox", "ats": "manual", "careers": "https://upstox.com/careers/", "segment": "Mid-size", "domain": "Broking, wealth"},
   {"name": "PayU", "ats": "manual", "careers": "https://corporate.payu.com/careers/", "segment": "Large", "domain": "Payments, lending"},
