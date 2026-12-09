@@ -170,15 +170,23 @@ def _workday_posted(text: str | None) -> str | None:
     return None
 
 
+# Big banks list thousands of jobs, so search for the early-role titles themselves.
+WORKDAY_TERMS = [
+    "associate product manager", "product associate", "product analyst",
+    "specialist product management", "assistant manager product",
+    "associate product owner", "product management associate",
+]
+
+
 def fetch_workday(company: dict) -> list[Candidate]:
     host, tenant, site = company["host"], company["tenant"], company["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
     # Workday rate-limits hard: browser-like headers, a pause between pages, patient retries.
     hdrs = {"Origin": f"https://{host}", "Referer": f"https://{host}/{site}", "Accept-Language": "en-US"}
     found: dict[str, dict] = {}
-    for term in company.get("search_terms") or ["product"]:
+    for term in company.get("search_terms") or WORKDAY_TERMS:
         offset, total = 0, None
-        while offset < 400:
+        while offset < 60:  # results are ranked by relevance, so the first pages hold the matches
             if offset:
                 time.sleep(1.5)
             data = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
