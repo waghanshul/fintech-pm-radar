@@ -53,7 +53,7 @@ REMOTIVE = {"jobs": [
 ]}
 
 
-def fake_get(url, headers=None):
+def fake_get(url, headers=None, **kw):
     if "greenhouse" in url:
         return GREENHOUSE
     if "lever" in url:
@@ -67,7 +67,7 @@ def fake_get(url, headers=None):
     raise FetchError("HTTP 404")
 
 
-def fake_post(url, payload, headers=None):
+def fake_post(url, payload, headers=None, **kw):
     return WORKDAY_LIST
 
 
@@ -96,12 +96,13 @@ class EndToEndTests(unittest.TestCase):
             mock.patch.object(run, "HEALTH_FILE", root / "docs" / "data" / "health.json"),
             mock.patch.object(sources, "get_json", side_effect=self._get),
             mock.patch.object(sources, "post_json", side_effect=fake_post),
+            mock.patch("time.sleep", lambda *_: None),
         ]
         for p in self.patches:
             p.start()
         self.root = root
 
-    def _get(self, url, headers=None):
+    def _get(self, url, headers=None, **kw):
         if "missing-slug-404" in url:
             raise FetchError("HTTP 404")
         return fake_get(url, headers)

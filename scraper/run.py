@@ -138,28 +138,42 @@ def main() -> int:
     health: dict[str, dict] = {}
     ok_keys: set[str] = set()
 
+    def record(company, cands, err, secs):
+        key = source_key(company)
+        entry = {
+            "key": key, "name": company["name"], "ats": company["ats"],
+            "segment": company.get("segment", ""), "careers": career_url(company),
+            "checked_at": now_iso, "seconds": round(secs, 1),
+        }
+        if err is not None:
+            entry.update(ok=False, error=err, total=0, matched=0, near_misses=[])
+            print(f"  ✗ {company['name']:<32} {err}")
+        else:
+            ok_keys.add(key)
+            matched, misses = 0, []
+            for c in cands:
+                rec = to_record(c, company, key, now_iso)
+                if rec:
+                    found[rec["id"]] = rec
+                    matched += 1
+                elif "product" in c.title.lower() and len(misses) < 12:
+                    # Product titles that were dropped: shown in health.json to tune the rules.
+                    misses.append(f"{c.title} | {c.display_location or ', '.join(t for t in c.location_texts if t)}"[:140])
+            entry.update(ok=True, error=None, total=len(cands), matched=matched, near_misses=misses)
+            print(f"  ✓ {company['name']:<32} {len(cands):>4} jobs, {matched} match")
+            for m in misses:
+                print(f"      dropped: {m}")
+        health[key] = entry
+
+    # Workday sites share infrastructure and rate-limit, so they run one at a time.
+    parallel = [c for c in to_run if c["ats"] != "workday"]
+    serial = [c for c in to_run if c["ats"] == "workday"]
     with cf.ThreadPoolExecutor(max_workers=12) as pool:
-        for company, cands, err, secs in pool.map(run_source, to_run):
-            key = source_key(company)
-            entry = {
-                "key": key, "name": company["name"], "ats": company["ats"],
-                "segment": company.get("segment", ""), "careers": career_url(company),
-                "checked_at": now_iso, "seconds": round(secs, 1),
-            }
-            if err is not None:
-                entry.update(ok=False, error=err, total=0, matched=0)
-                print(f"  ✗ {company['name']:<32} {err}")
-            else:
-                ok_keys.add(key)
-                matched = 0
-                for c in cands:
-                    rec = to_record(c, company, key, now_iso)
-                    if rec:
-                        found[rec["id"]] = rec
-                        matched += 1
-                entry.update(ok=True, error=None, total=len(cands), matched=matched)
-                print(f"  ✓ {company['name']:<32} {len(cands):>4} jobs, {matched} match")
-            health[key] = entry
+        for result in pool.map(run_source, parallel):
+            record(*result)
+    for company in serial:
+        record(*run_source(company))
+        time.sleep(3)
 
     # Keep the health of sources that were not run this time (aggregators between their slots).
     for key, h in prev_health.items():

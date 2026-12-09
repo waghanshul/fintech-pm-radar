@@ -10,6 +10,7 @@ from __future__ import annotations
 import datetime as dt
 import os
 import re
+import time
 import urllib.parse
 from dataclasses import dataclass, field
 
@@ -51,19 +52,8 @@ def _iso_date(value) -> str | None:
 # --------------------------------------------------------------------------
 
 def fetch_greenhouse(company: dict) -> list[Candidate]:
-    slug = company["slug"]
-    hosts = ["boards-api.greenhouse.io", "boards-api.eu.greenhouse.io"]
-    if company.get("region") == "eu":
-        hosts.reverse()
-    data, err = None, None
-    for host in hosts:
-        try:
-            data = get_json(f"https://{host}/v1/boards/{slug}/jobs?content=true")
-            break
-        except FetchError as e:
-            err = e
-    if data is None:
-        raise err or FetchError("not found")
+    # One API host serves both US- and EU-hosted boards.
+    data = get_json(f"https://boards-api.greenhouse.io/v1/boards/{company['slug']}/jobs?content=true")
     out = []
     for j in data.get("jobs", []):
         offices = [o.get("location") or o.get("name") or "" for o in j.get("offices") or []]
@@ -90,7 +80,7 @@ def fetch_lever(company: dict) -> list[Candidate]:
     hosts = ["api.lever.co", "api.eu.lever.co"]
     if company.get("region") == "eu":
         hosts.reverse()
-    data, err = None, None
+    data, errors = None, []
     for host in hosts:
         try:
             data = get_json(f"https://{host}/v0/postings/{slug}?mode=json")
@@ -98,9 +88,9 @@ def fetch_lever(company: dict) -> list[Candidate]:
                 break
             data = None
         except FetchError as e:
-            err = e
+            errors.append(str(e))
     if data is None:
-        raise err or FetchError("not found")
+        raise FetchError(errors[0] if errors else "not found")
     out = []
     for j in data:
         cats = j.get("categories") or {}
@@ -177,11 +167,16 @@ def _workday_posted(text: str | None) -> str | None:
 def fetch_workday(company: dict) -> list[Candidate]:
     host, tenant, site = company["host"], company["tenant"], company["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
+    # Workday rate-limits hard: browser-like headers, a pause between pages, patient retries.
+    hdrs = {"Origin": f"https://{host}", "Referer": f"https://{host}/{site}", "Accept-Language": "en-US"}
     found: dict[str, dict] = {}
     for term in company.get("search_terms") or ["product"]:
         offset, total = 0, None
         while offset < 400:
-            data = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
+            if offset:
+                time.sleep(1.5)
+            data = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
+                             headers=hdrs, retries=3)
             postings = data.get("jobPostings") or []
             if total is None:
                 total = data.get("total") or 0
@@ -200,8 +195,9 @@ def fetch_workday(company: dict) -> list[Candidate]:
         multi = bool(re.match(r"\d+\s+locations?", loc_text.lower()))
         if not multi and classify_location([loc_text]) is None:
             continue
+        time.sleep(1)
         try:
-            info = (get_json(f"{base}{path}") or {}).get("jobPostingInfo") or {}
+            info = (get_json(f"{base}{path}", headers=hdrs, retries=3) or {}).get("jobPostingInfo") or {}
         except FetchError:
             info = {}
         locs = [loc_text, info.get("location", ""), *(info.get("additionalLocations") or [])]

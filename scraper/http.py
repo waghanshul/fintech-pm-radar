@@ -32,6 +32,13 @@ def _request(url: str, data: bytes | None = None, headers: dict | None = None, r
             last = FetchError(f"HTTP {e.code}")
             if e.code in (400, 401, 403, 404, 410, 422):
                 break  # not worth retrying
+            if e.code == 429 and attempt < retries:
+                try:
+                    wait = min(int(e.headers.get("Retry-After", "")), 60)
+                except (TypeError, ValueError):
+                    wait = 10 * (attempt + 1)
+                time.sleep(wait)
+                continue
         except (urllib.error.URLError, TimeoutError) as e:
             last = FetchError(f"network: {getattr(e, 'reason', e)}")
         except json.JSONDecodeError:
@@ -41,9 +48,9 @@ def _request(url: str, data: bytes | None = None, headers: dict | None = None, r
     raise last or FetchError("unknown error")
 
 
-def get_json(url: str, headers: dict | None = None):
-    return _request(url, headers=headers)
+def get_json(url: str, headers: dict | None = None, retries: int = 1):
+    return _request(url, headers=headers, retries=retries)
 
 
-def post_json(url: str, payload: dict, headers: dict | None = None):
-    return _request(url, data=json.dumps(payload).encode("utf-8"), headers=headers)
+def post_json(url: str, payload: dict, headers: dict | None = None, retries: int = 1):
+    return _request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, retries=retries)
