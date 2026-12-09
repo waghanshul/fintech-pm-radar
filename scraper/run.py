@@ -159,8 +159,10 @@ def main() -> int:
                 elif "product" in c.title.lower() and len(misses) < 12:
                     # Product titles that were dropped: shown in health.json to tune the rules.
                     misses.append(f"{c.title} | {c.display_location or ', '.join(t for t in c.location_texts if t)}"[:140])
-            entry.update(ok=True, error=None, total=len(cands), matched=matched, near_misses=misses)
-            print(f"  ✓ {company['name']:<32} {len(cands):>4} jobs, {matched} match")
+            total = getattr(cands, "raw_total", None)
+            total = len(cands) if total is None else total
+            entry.update(ok=True, error=None, total=total, matched=matched, near_misses=misses)
+            print(f"  ✓ {company['name']:<32} {total:>4} jobs, {matched} match")
             for m in misses:
                 print(f"      dropped: {m}")
         health[key] = entry

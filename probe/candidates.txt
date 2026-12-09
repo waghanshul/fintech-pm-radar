@@ -1,0 +1,173 @@
+# Company name | segment | domain
+# Indian fintechs
+Cashfree | Mid-size | Payments
+Juspay | Mid-size | Payments
+PhonePe | Large | Payments, UPI
+BharatPe | Mid-size | Merchant payments
+MobiKwik | Mid-size | Payments, lending
+Pine Labs | Large | Merchant payments
+slice | Mid-size | Banking, UPI credit
+Jupiter Money | Startup | Neobank
+Niyo | Startup | Neobank
+Open Financial | Startup | SME banking
+M2P Fintech | Mid-size | Banking tech
+Setu | Startup | Banking APIs
+Decentro | Startup | Banking APIs
+Perfios | Mid-size | Credit data
+Signzy | Startup | KYC
+HyperVerge | Startup | KYC, identity
+IDfy | Mid-size | KYC, risk
+Bureau | Startup | Identity, fraud
+Digio | Startup | eSign, KYC
+Leegality | Startup | eSign
+FinBox | Startup | Lending infra
+Lentra | Startup | Lending infra
+KreditBee | Mid-size | Lending
+Moneyview | Mid-size | Lending
+Fibe | Mid-size | Lending
+Kissht | Mid-size | Lending
+Lendingkart | Mid-size | SME lending
+Indifi | Startup | SME lending
+FlexiLoans | Startup | SME lending
+Navi | Mid-size | Lending, UPI
+smallcase | Mid-size | Wealth
+Zerodha | Large | Broking
+INDmoney | Mid-size | Wealth
+Kuvera | Startup | Wealth
+Scripbox | Startup | Wealth
+Dezerv | Startup | Wealth
+Wint Wealth | Startup | Fixed income
+Grip Invest | Startup | Fixed income
+Jiraaf | Startup | Fixed income
+Stable Money | Startup | Fixed deposits
+Dhan | Mid-size | Broking
+Angel One | Large | Broking
+5paisa | Mid-size | Broking
+Sensibull | Startup | Trading tools
+Fyers | Mid-size | Broking
+Jar | Startup | Savings, digital gold
+FamPay | Startup | Teen payments
+Uni Cards | Startup | Credit cards
+OneCard | Mid-size | Credit cards
+FPL Technologies | Mid-size | Credit cards
+Kiwi | Startup | UPI credit
+Scapia | Startup | Travel credit card
+Freo | Startup | Neobank
+Refyne | Startup | Earned wage access
+Simpl | Mid-size | BNPL
+LazyPay | Mid-size | BNPL
+Snapmint | Startup | BNPL
+Khatabook | Mid-size | SME tools
+OkCredit | Startup | SME tools
+Vyapar | Startup | SME tools
+Mswipe | Mid-size | Merchant payments
+Innoviti | Startup | Merchant payments
+Easebuzz | Mid-size | Payments
+Instamojo | Startup | Payments
+Credgenics | Startup | Collections
+Spocto | Startup | Collections
+Rupeek | Startup | Gold loans
+indiagold | Startup | Gold loans
+Acko | Mid-size | Insurtech
+Digit Insurance | Large | Insurtech
+Policybazaar | Large | Insurtech
+Ditto Insurance | Startup | Insurtech
+Plum | Startup | Insurtech
+Onsurity | Startup | Insurtech
+CoinDCX | Mid-size | Crypto
+CoinSwitch | Mid-size | Crypto
+Mudrex | Startup | Crypto
+Transak | Startup | Crypto payments
+Airpay | Mid-size | Payments
+PayU | Large | Payments, lending
+Upstox | Mid-size | Broking, wealth
+Groww | Large | Wealth, broking
+Paytm Money | Mid-size | Wealth
+Yubi | Mid-size | Debt markets
+CredAvenue | Mid-size | Debt markets
+Recko | Startup | Reconciliation
+Fintra | Startup | Payments
+Zolve | Startup | Cross-border banking
+Skydo | Startup | Cross-border payments
+Karbon Card | Startup | Corporate cards
+EnKash | Startup | Corporate cards
+Volopay | Startup | Corporate cards
+Zaggle | Mid-size | Spend management
+Mintoak | Startup | Merchant payments
+Neokred | Startup | Banking infra
+Tartan | Startup | Data APIs
+Sahamati | Startup | Account aggregator
+Finvu | Startup | Account aggregator
+OneMoney | Startup | Account aggregator
+Kotak811 | Large | Neobank
+# Global fintechs that hire in India or remotely
+Wise | Large | Cross-border payments
+Revolut | Large | Neobank
+Airwallex | Mid-size | Cross-border payments
+Rapyd | Mid-size | Payments
+Thunes | Mid-size | Cross-border payments
+Tazapay | Startup | Cross-border payments
+Checkout.com | Mid-size | Payments
+Adyen | Large | Payments
+Marqeta | Large | Card issuing
+Chime | Large | Neobank
+SoFi | Large | Neobank
+Robinhood | Large | Broking
+Affirm | Large | BNPL
+Klarna | Large | BNPL
+N26 | Mid-size | Neobank
+Monzo | Mid-size | Neobank
+Nubank | Large | Neobank
+dLocal | Mid-size | Payments
+EBANX | Mid-size | Payments
+Payhawk | Mid-size | Spend management
+Pleo | Mid-size | Spend management
+Spendesk | Mid-size | Spend management
+Remote | Mid-size | Global payroll
+Papaya Global | Mid-size | Global payroll
+Rippling | Large | Payroll, spend
+Chainalysis | Mid-size | Crypto compliance
+Fireblocks | Mid-size | Crypto infra
+MoonPay | Mid-size | Crypto payments
+BitGo | Mid-size | Crypto custody
+Anchorage Digital | Mid-size | Crypto custody
+Paxos | Mid-size | Stablecoins
+Gemini | Mid-size | Crypto
+OKX | Large | Crypto
+Alchemy | Mid-size | Crypto infra
+Plaid | Mid-size | Open banking
+Mercury | Mid-size | Business banking
+Deel | Mid-size | Global payroll
+Modern Treasury | Startup | Payments ops
+Unit | Startup | Banking as a service
+Synctera | Startup | Banking as a service
+Sardine | Startup | Fraud
+Alloy | Mid-size | Identity, fraud
+Persona | Mid-size | Identity
+Socure | Mid-size | Identity
+Sumsub | Mid-size | KYC
+Onfido | Mid-size | KYC
+ComplyAdvantage | Mid-size | AML
+Hawk AI | Startup | AML
+Feedzai | Mid-size | Fraud
+Featurespace | Mid-size | Fraud
+Bluevine | Mid-size | SME banking
+Aspire | Mid-size | SME banking
+Brex | Mid-size | Corporate cards
+Ramp | Mid-size | Corporate cards
+Circle | Large | Stablecoins
+Ripple | Mid-size | Cross-border, crypto
+Kraken | Mid-size | Crypto
+Coinbase | Large | Crypto
+Stripe | Large | Payments
+Payoneer | Large | Cross-border payments
+Tide | Mid-size | SME banking
+Nium | Mid-size | Cross-border payments
+Moniepoint | Mid-size | Payments, banking
+Flywire | Large | Cross-border payments
+Toast | Large | Restaurant payments
+Paddle | Mid-size | Payments
+Chargebee | Mid-size | Billing
+Razorpay | Mid-size | Payments
+CRED | Mid-size | Payments, credit
+Zeta | Mid-size | Banking tech

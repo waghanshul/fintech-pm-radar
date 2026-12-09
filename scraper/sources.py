@@ -31,6 +31,12 @@ class Candidate:
     display_location: str = ""
 
 
+class JobList(list):
+    """A list of candidates that also remembers how many jobs the source listed in total
+    (Workday and SmartRecruiters drop non-matching titles before returning)."""
+    raw_total: int | None = None
+
+
 def _iso_date(value) -> str | None:
     """Accept ISO strings, epoch seconds or epoch milliseconds."""
     if value in (None, ""):
@@ -186,7 +192,8 @@ def fetch_workday(company: dict) -> list[Candidate]:
             offset += 20
             if not postings or offset >= total:
                 break
-    out = []
+    out = JobList()
+    out.raw_total = len(found)
     for path, p in found.items():
         title = p.get("title", "")
         if not classify_title(title):
@@ -225,7 +232,7 @@ def fetch_workday(company: dict) -> list[Candidate]:
 
 def fetch_smartrecruiters(company: dict) -> list[Candidate]:
     cid = company["slug"]
-    out, offset = [], 0
+    out, offset = JobList(), 0
     postings = []
     while offset < 500:
         q = urllib.parse.urlencode({"q": "product", "limit": 100, "offset": offset})
@@ -235,6 +242,7 @@ def fetch_smartrecruiters(company: dict) -> list[Candidate]:
         offset += 100
         if len(batch) < 100 or offset >= (data.get("totalFound") or 0):
             break
+    out.raw_total = len(postings)
     for p in postings:
         title = p.get("name", "")
         if not classify_title(title):
