@@ -54,6 +54,9 @@
   .link { display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: var(--text); }
   .link:hover { border-color: var(--accent); }
   .link small { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
+  .msearch { width: 100%; max-width: 360px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--panel); color: var(--text); font: inherit; font-size: 14px; margin-bottom: 12px; }
+  .group h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 18px 0 8px; }
   details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
   summary { cursor: pointer; font-weight: 600; }
   .health td, .health th { padding: 6px 8px; font-size: 13px; }
@@ -102,7 +105,8 @@
   <section>
     <h2>Check these by hand</h2>
     <p>These companies' career sites have no public job feed the tracker can read, so check them directly.</p>
-    <div class="links" id="manual"></div>
+    <input type="search" id="mq" class="msearch" placeholder="Filter companies…" aria-label="Filter companies">
+    <div id="manual"></div>
   </section>
 
   <section>
@@ -201,7 +205,7 @@
         '<td class="role"><a href="' + esc(safeUrl(j.url)) + '" target="_blank" rel="noopener">' + esc(j.title) + "</a>" +
           '<div class="sub">' + (fresh ? '<span class="badge new">New</span>' : "") + '<span class="badge">' + esc(j.role_type) + "</span>" +
           '<span class="badge">' + esc(j.source) + "</span></div></td>" +
-        '<td data-label="Company">' + esc(j.company) + '<div class="sub">' + esc([j.segment !== "Unknown" ? j.segment : "", j.domain].filter(Boolean).join(" · ")) + "</div></td>" +
+        '<td data-label="Company">' + esc(j.company) + '<div class="sub">' + esc([j.segment !== "Unknown" ? j.segment : "", j.category, j.domain].filter(Boolean).join(" · ")) + "</div></td>" +
         '<td data-label="Experience" class="nowrap">' + esc(j.experience || "Not stated") + "</td>" +
         '<td data-label="Location"><span class="badge loc">' + esc(j.location_type) + '</span><div class="sub">' + esc(j.location) + "</div>" +
           (j.location_type === "Global remote" ? '<div class="sub">Confirm India is eligible</div>' : "") + "</td>" +
@@ -227,13 +231,27 @@
     $("stats").innerHTML = parts.map(function (p) { return '<span class="stat">' + p + "</span>"; }).join("");
   }
 
+  var CATEGORY_ORDER = ["Bank", "Small finance bank", "Payments bank", "Payments", "Lending", "Banking tech",
+    "KYC & RegTech", "Wealth & broking", "Insurtech", "Crypto", "Other"];
   function renderManual() {
-    var list = (state.health && state.health.manual) || [];
-    list.sort(function (a, b) { return a.name.localeCompare(b.name); });
-    $("manual").innerHTML = list.map(function (c) {
-      return '<a class="link" href="' + esc(safeUrl(c.careers)) + '" target="_blank" rel="noopener">' + esc(c.name) +
-        "<small>" + esc([c.segment, c.domain].filter(Boolean).join(" · ")) + "</small></a>";
-    }).join("") || '<div class="sub">None.</div>';
+    var list = ((state.health && state.health.manual) || []).slice();
+    var q = ($("mq").value || "").trim().toLowerCase();
+    if (q) list = list.filter(function (c) {
+      return [c.name, c.domain, c.category, c.segment].join(" ").toLowerCase().indexOf(q) !== -1;
+    });
+    var groups = {};
+    list.forEach(function (c) { var k = c.category || "Other"; (groups[k] = groups[k] || []).push(c); });
+    var keys = Object.keys(groups).sort(function (a, b) {
+      var ia = CATEGORY_ORDER.indexOf(a), ib = CATEGORY_ORDER.indexOf(b);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
+    });
+    $("manual").innerHTML = keys.map(function (k) {
+      var items = groups[k].sort(function (a, b) { return a.name.localeCompare(b.name); });
+      return '<div class="group"><h3>' + esc(k) + " (" + items.length + ')</h3><div class="links">' + items.map(function (c) {
+        return '<a class="link" href="' + esc(safeUrl(c.careers)) + '" target="_blank" rel="noopener">' + esc(c.name) +
+          "<small>" + esc([c.segment, c.domain].filter(Boolean).join(" · ")) + "</small></a>";
+      }).join("") + "</div></div>";
+    }).join("") || '<div class="sub">No companies match.</div>';
   }
 
   function renderExternal() {
@@ -292,6 +310,7 @@
     store.set(LAST_VISIT_KEY, new Date().toISOString().slice(0, 19) + "+00:00");
   });
 
+  $("mq").addEventListener("input", renderManual);
   ["q", "role", "loc", "seg", "age", "onlyNew"].forEach(function (id) {
     $(id).addEventListener(id === "q" ? "input" : "change", render);
   });

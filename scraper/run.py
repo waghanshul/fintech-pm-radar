@@ -102,6 +102,7 @@ def to_record(c: Candidate, company: dict, key: str, now_iso: str) -> dict | Non
         "company": c.company.strip() or company.get("name", ""),
         "segment": company.get("segment", "Unknown") if not is_aggregator else "Unknown",
         "domain": company.get("domain", "") if not is_aggregator else "",
+        "category": company.get("category", "") if not is_aggregator else "",
         "location": display_loc.strip(),
         "location_type": loc_type,
         "experience": experience,
@@ -188,7 +189,8 @@ def main() -> int:
 
     # Manual companies: no feed, shown on the site as career-page links.
     manual = [
-        {"name": c["name"], "segment": c.get("segment", ""), "domain": c.get("domain", ""), "careers": c.get("careers", "")}
+        {"name": c["name"], "segment": c.get("segment", ""), "domain": c.get("domain", ""),
+         "category": c.get("category", "Other"), "careers": c.get("careers", "")}
         for c in companies if c.get("ats") == "manual"
     ]
 

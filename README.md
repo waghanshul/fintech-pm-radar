@@ -61,10 +61,12 @@ its slug is probably wrong.
 
 ## Finding more companies
 
-`probe/candidates.txt` lists fintech names. Editing it runs **Find company job boards**,
-which tries likely slugs on Greenhouse, Lever and Ashby and writes the boards that answered
+`probe/master_list.txt` lists about 385 fintech companies (banks, small finance banks, payments
+banks, NBFCs, payments, lending, KYC/RegTech, wealth, insurtech, crypto, banking tech; India and
+global) as `Company | segment | category | domain | region`. Editing it runs **Find company job boards**,
+which tries likely slugs on Greenhouse, Lever, Ashby, SmartRecruiters and Workable and writes the feeds that answered
 (with how many India jobs each has) to `probe/results.json`. Review the hits, since a slug can
-belong to an unrelated company, then add the real ones to `companies.json`.
+belong to an unrelated company, then add the real ones to `companies.json`. Companies with no feed are listed on the site as links to check by hand, grouped by category.
 
 ## Notes
 
