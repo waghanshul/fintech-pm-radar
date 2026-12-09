@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T06:39:39+00:00",
+ "generated_at": "2026-12-09T07:02:10+00:00",
  "counts": {
   "jobs": 2,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "sources_ok": 62,
-  "sources_failed": 1,
+  "sources_failed": 0,
   "manual_companies": 58
  },
  "jobs": [
@@ -21,7 +21,7 @@
    "experience": "2–4 yrs",
    "posted": "2026-10-12",
    "first_seen": "2026-12-09T06:39:39+00:00",
-   "last_seen": "2026-12-09T06:39:39+00:00",
+   "last_seen": "2026-12-09T07:02:10+00:00",
    "url": "https://jobs.lever.co/fampay/b11c81ce-fe5c-4eb6-a3e1-d268dd3ad926",
    "source": "Lever",
    "via_aggregator": false
@@ -39,7 +39,7 @@
    "experience": "3+ yrs",
    "posted": "2026-07-13",
    "first_seen": "2026-12-09T06:02:03+00:00",
-   "last_seen": "2026-12-09T06:39:39+00:00",
+   "last_seen": "2026-12-09T07:02:10+00:00",
    "url": "https://www.payoneer.com/careers/position/7988148/?gh_jid=7988148",
    "source": "Greenhouse",
    "via_aggregator": false
