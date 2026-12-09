@@ -62,6 +62,33 @@ def classify_title(title: str) -> str | None:
     return None
 
 
+GENERIC_PM = re.compile(r"\bproduct\s+(manager|management|owner)\b|\bproduct\s*[\-–]\s*\w")
+EARLY_BY_EXPERIENCE = "Product Manager (≤2 yrs asked)"
+MAX_MIN_YEARS = 2
+
+
+def min_years(experience: str) -> float | None:
+    """Lower bound in years of an extracted experience string ('1–3 yrs' -> 1, '6–18 months' -> 0.5)."""
+    m = re.match(r"(\d+(?:\.\d+)?)", experience or "")
+    if not m:
+        return None
+    n = float(m.group(1))
+    return n / 12 if "month" in experience else n
+
+
+def classify_generic_pm(title: str, experience: str) -> str | None:
+    """A plain 'Product Manager' title counts as early-career when the posting asks for 2 years or less."""
+    t = " " + re.sub(r"\s+", " ", title.lower()) + " "
+    if not GENERIC_PM.search(t) or EXCLUDE_TITLE.search(t):
+        return None
+    if re.search(r"\b(group|manager,?\s+product|product\s+(lead|head))\b", t):
+        return None
+    lo = min_years(experience)
+    if lo is None or lo > MAX_MIN_YEARS:
+        return None
+    return EARLY_BY_EXPERIENCE
+
+
 # --------------------------------------------------------------------------
 # Locations
 # --------------------------------------------------------------------------

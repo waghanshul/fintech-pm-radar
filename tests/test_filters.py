@@ -1,8 +1,8 @@
 import unittest
 
 from scraper.filters import (
-    GLOBAL_REMOTE, INDIA, INDIA_REMOTE,
-    classify_location, classify_title, extract_experience, is_fintech, strip_html,
+    EARLY_BY_EXPERIENCE, GLOBAL_REMOTE, INDIA, INDIA_REMOTE,
+    classify_generic_pm, classify_location, classify_title, extract_experience, is_fintech, strip_html,
 )
 
 
@@ -41,6 +41,21 @@ class TitleTests(unittest.TestCase):
         ]:
             with self.subTest(title=title):
                 self.assertIsNone(classify_title(title))
+
+
+class GenericPMTests(unittest.TestCase):
+    def test_low_experience_pm_kept(self):
+        self.assertEqual(classify_generic_pm("Product Manager", "1–3 yrs"), EARLY_BY_EXPERIENCE)
+        self.assertEqual(classify_generic_pm("Product Management - UPI Growth", "2+ yrs"), EARLY_BY_EXPERIENCE)
+        self.assertEqual(classify_generic_pm("Product Manager (Transaction Monitoring)", "0–2 yrs"), EARLY_BY_EXPERIENCE)
+
+    def test_dropped(self):
+        self.assertIsNone(classify_generic_pm("Product Manager", "3–5 yrs"))
+        self.assertIsNone(classify_generic_pm("Product Manager", ""))
+        self.assertIsNone(classify_generic_pm("Senior Product Manager", "1–3 yrs"))
+        self.assertIsNone(classify_generic_pm("Group Product Manager", "1–3 yrs"))
+        self.assertIsNone(classify_generic_pm("Product Designer", "1–3 yrs"))
+        self.assertIsNone(classify_generic_pm("Product Manager II", "1–3 yrs"))
 
 
 class LocationTests(unittest.TestCase):

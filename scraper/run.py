@@ -18,7 +18,8 @@ import sys
 import time
 from pathlib import Path
 
-from .filters import GLOBAL_REMOTE, INDIA_REMOTE, classify_location, classify_title, extract_experience, is_fintech
+from .filters import (GLOBAL_REMOTE, INDIA_REMOTE, classify_generic_pm, classify_location, classify_title,
+                      extract_experience, is_fintech)
 from .http import FetchError
 from .notify import notify_new_jobs
 from .sources import AGGREGATORS, FETCHERS, Candidate
@@ -77,7 +78,8 @@ def norm(s: str) -> str:
 
 
 def to_record(c: Candidate, company: dict, key: str, now_iso: str) -> dict | None:
-    role = classify_title(c.title)
+    experience = extract_experience(c.description) or extract_experience(c.title)
+    role = classify_title(c.title) or classify_generic_pm(c.title, experience)
     if not role:
         return None
     loc_type = classify_location(c.location_texts, c.remote_flag)
@@ -100,7 +102,7 @@ def to_record(c: Candidate, company: dict, key: str, now_iso: str) -> dict | Non
         "domain": company.get("domain", "") if not is_aggregator else "",
         "location": display_loc.strip(),
         "location_type": loc_type,
-        "experience": extract_experience(c.description),
+        "experience": experience,
         "posted": c.posted,
         "first_seen": now_iso,
         "last_seen": now_iso,
