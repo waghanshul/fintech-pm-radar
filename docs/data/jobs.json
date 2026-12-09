@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T06:02:03+00:00",
+ "generated_at": "2026-12-09T06:04:13+00:00",
  "counts": {
   "jobs": 1,
-  "new_this_run": 1,
-  "sources_ok": 21,
-  "sources_failed": 23,
-  "manual_companies": 49
+  "new_this_run": 0,
+  "sources_ok": 29,
+  "sources_failed": 1,
+  "manual_companies": 62
  },
  "jobs": [
   {
@@ -21,7 +21,7 @@
    "experience": "3+ yrs",
    "posted": "2026-07-13",
    "first_seen": "2026-12-09T06:02:03+00:00",
-   "last_seen": "2026-12-09T06:02:03+00:00",
+   "last_seen": "2026-12-09T06:04:13+00:00",
    "url": "https://www.payoneer.com/careers/position/7988148/?gh_jid=7988148",
    "source": "Greenhouse",
    "via_aggregator": false

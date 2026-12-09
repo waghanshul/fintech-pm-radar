@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:02:03+00:00",
+ "generated_at": "2026-12-09T06:04:13+00:00",
  "sources": [
   {
    "key": "adzuna",
@@ -15,290 +15,18 @@
    "matched": 0
   },
   {
-   "key": "greenhouse:airwallex",
-   "name": "Airwallex",
-   "ats": "greenhouse",
-   "segment": "Mid-size",
-   "careers": "https://job-boards.greenhouse.io/airwallex",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.2,
-   "ok": false,
-   "error": "network: [Errno -2] Name or service not known",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "greenhouse:aspire",
-   "name": "Aspire",
-   "ats": "greenhouse",
-   "segment": "Mid-size",
-   "careers": "https://job-boards.greenhouse.io/aspire",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.3,
-   "ok": false,
-   "error": "network: [Errno -2] Name or service not known",
-   "total": 0,
-   "matched": 0
-  },
-  {
    "key": "workday:blackrock/BlackRock_Professional",
    "name": "BlackRock",
    "ats": "workday",
    "segment": "Large",
    "careers": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.1,
-   "ok": false,
-   "error": "HTTP 429",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 18.5,
+   "ok": true,
+   "error": null,
    "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "greenhouse:bluevine",
-   "name": "Bluevine",
-   "ats": "greenhouse",
-   "segment": "Mid-size",
-   "careers": "https://job-boards.greenhouse.io/bluevine",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.2,
-   "ok": false,
-   "error": "network: [Errno -2] Name or service not known",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:broadridge/Careers",
-   "name": "Broadridge",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://broadridge.wd5.myworkdayjobs.com/Careers",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 7.5,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "greenhouse:checkoutcom",
-   "name": "Checkout.com",
-   "ats": "greenhouse",
-   "segment": "Mid-size",
-   "careers": "https://job-boards.greenhouse.io/checkoutcom",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.2,
-   "ok": false,
-   "error": "network: [Errno -2] Name or service not known",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "greenhouse:circle",
-   "name": "Circle",
-   "ats": "greenhouse",
-   "segment": "Large",
-   "careers": "https://job-boards.greenhouse.io/circle",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.2,
-   "ok": false,
-   "error": "network: [Errno -2] Name or service not known",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:citi/2",
-   "name": "Citi",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://citi.wd5.myworkdayjobs.com/2",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 8.2,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:db/DBWebsite",
-   "name": "Deutsche Bank",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://db.wd3.myworkdayjobs.com/DBWebsite",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.9,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:equifax/External",
-   "name": "Equifax",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://equifax.wd5.myworkdayjobs.com/External",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 7.0,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:fiserv/EXT",
-   "name": "Fiserv",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://fiserv.wd5.myworkdayjobs.com/EXT",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 10.1,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "lever:jar-app",
-   "name": "Jar",
-   "ats": "lever",
-   "segment": "Startup",
-   "careers": "https://jobs.lever.co/jar-app",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 1.2,
-   "ok": false,
-   "error": "HTTP 404",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:mastercard/CorporateCareers",
-   "name": "Mastercard",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.1,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:ntrs/northerntrust",
-   "name": "Northern Trust",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.1,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:paypal/jobs",
-   "name": "PayPal",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://paypal.wd1.myworkdayjobs.com/jobs",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.1,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "lever:payu",
-   "name": "PayU",
-   "ats": "lever",
-   "segment": "Large",
-   "careers": "https://jobs.lever.co/payu",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.8,
-   "ok": false,
-   "error": "HTTP 404",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "greenhouse:phonepe",
-   "name": "PhonePe",
-   "ats": "greenhouse",
-   "segment": "Large",
-   "careers": "https://job-boards.greenhouse.io/phonepe",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.2,
-   "ok": false,
-   "error": "network: [Errno -2] Name or service not known",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "lever:plaid",
-   "name": "Plaid",
-   "ats": "lever",
-   "segment": "Mid-size",
-   "careers": "https://jobs.lever.co/plaid",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.9,
-   "ok": false,
-   "error": "HTTP 404",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "lever:setu",
-   "name": "Setu",
-   "ats": "lever",
-   "segment": "Startup",
-   "careers": "https://jobs.lever.co/setu",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 1.0,
-   "ok": false,
-   "error": "HTTP 404",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:statestreet/Global",
-   "name": "State Street",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://statestreet.wd1.myworkdayjobs.com/Global",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 7.3,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "workday:transunion/TransUnion",
-   "name": "TransUnion",
-   "ats": "workday",
-   "segment": "Large",
-   "careers": "https://transunion.wd5.myworkdayjobs.com/TransUnion",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 7.3,
-   "ok": false,
-   "error": "HTTP 429",
-   "total": 0,
-   "matched": 0
-  },
-  {
-   "key": "lever:upstox",
-   "name": "Upstox",
-   "ats": "lever",
-   "segment": "Mid-size",
-   "careers": "https://jobs.lever.co/upstox",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.8,
-   "ok": false,
-   "error": "HTTP 404",
-   "total": 0,
-   "matched": 0
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "greenhouse:brex",
@@ -306,12 +34,57 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/brex",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.5,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 264,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Product Counsel, Card | Seattle, Washington, United States",
+    "Product Counsel, Card | New York, New York, United States",
+    "Product Counsel, Card | San Francisco, California, United States",
+    "Product Marketing Lead | San Francisco, California, United States",
+    "Senior Manager, Technical Recruiting (Product & Design) | New York, New York, United States",
+    "Senior Manager, Technical Recruiting (Product & Design) | San Francisco, California, United States",
+    "Senior Manager, Technical Recruiting (Product & Design) | Seattle, Washington, United States",
+    "Senior Product Designer, T&E | New York, New York, United States",
+    "Senior Product Designer, T&E | San Francisco, California, United States",
+    "Senior Product Manager, Expenses | San Francisco, California, United States",
+    "Senior Product Manager, Expenses | Seattle, Washington, United States",
+    "Senior Product Manager, Expenses | New York, New York, United States"
+   ]
+  },
+  {
+   "key": "workday:broadridge/Careers",
+   "name": "Broadridge",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://broadridge.wd5.myworkdayjobs.com/Careers",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 86.9,
+   "ok": true,
+   "error": null,
+   "total": 2,
+   "matched": 0,
+   "near_misses": [
+    "Product Analyst (Hybrid NYC / Remote) | New York, NY",
+    "Product Analyst — Virtual Events and Shareholder Meetings | Edgewood, NY"
+   ]
+  },
+  {
+   "key": "workday:citi/2",
+   "name": "Citi",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://citi.wd5.myworkdayjobs.com/2",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 49.1,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "greenhouse:coinbase",
@@ -319,12 +92,26 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/coinbase",
-   "checked_at": "2026-12-09T06:02:03+00:00",
+   "checked_at": "2026-12-09T06:04:13+00:00",
    "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 255,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Associate Product Manager Intern | Hybrid - San Francisco, CA",
+    "Finance & Strategy Analyst, Product | Remote - USA",
+    "Group Product Manager, AI Foundations | Remote - USA",
+    "Group Product Manager, Compliance Automation | Remote - USA",
+    "Group Product Manager, Customer Engagement & Experience | Remote - USA",
+    "Group Product Manager, Money Movement | Remote - USA",
+    "Group Technical Program Manager, CX Product Experience | Remote - USA",
+    "Payments Infrastructure Product Manager | Remote - USA",
+    "Product Design Intern | Hybrid - San Francisco, CA",
+    "Product Manager II, Advanced Trading  | Remote - USA",
+    "Product Manager II, DeFi Borrow  | Remote - USA",
+    "Product Manager II, FP&A | Remote - USA"
+   ]
   },
   {
    "key": "lever:cred",
@@ -332,25 +119,43 @@
    "ats": "lever",
    "segment": "Mid-size",
    "careers": "https://jobs.lever.co/cred",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.1,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 10,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "product design | bengaluru"
+   ]
   },
   {
-   "key": "ashby:deel",
-   "name": "Deel",
-   "ats": "ashby",
-   "segment": "Mid-size",
-   "careers": "https://jobs.ashbyhq.com/deel",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.1,
+   "key": "workday:db/DBWebsite",
+   "name": "Deutsche Bank",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://db.wd3.myworkdayjobs.com/DBWebsite",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 51.7,
    "ok": true,
    "error": null,
    "total": 0,
-   "matched": 0
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "workday:equifax/External",
+   "name": "Equifax",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://equifax.wd5.myworkdayjobs.com/External",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 16.1,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "lever:epifi",
@@ -358,12 +163,29 @@
    "ats": "lever",
    "segment": "Startup",
    "careers": "https://jobs.lever.co/epifi",
-   "checked_at": "2026-12-09T06:02:03+00:00",
+   "checked_at": "2026-12-09T06:04:13+00:00",
    "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 0,
-   "matched": 0
+   "matched": 0,
+   "near_misses": []
+  },
+  {
+   "key": "workday:fiserv/EXT",
+   "name": "Fiserv",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://fiserv.wd5.myworkdayjobs.com/EXT",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 101.6,
+   "ok": true,
+   "error": null,
+   "total": 1,
+   "matched": 0,
+   "near_misses": [
+    "Applied Intelligence Product Analyst | 2 Locations"
+   ]
   },
   {
    "key": "greenhouse:groww",
@@ -371,12 +193,15 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/groww",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 7.6,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.2,
    "ok": true,
    "error": null,
    "total": 10,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Product Research Specialist (W from Groww) | Bengaluru-VTP, India"
+   ]
   },
   {
    "key": "ashby:kraken.com",
@@ -384,25 +209,40 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/kraken.com",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.1,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.2,
    "ok": true,
    "error": null,
    "total": 49,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Sr Product Manager - Quantitative Growth  | United States",
+    "Sr Product Manager - Quantitative Growth | United Kingdom",
+    "Sr Staff Product Designer - Krak | United States",
+    "Sr Staff Product Designer - Krak | United Kingdom",
+    "Engineering Manager – Growth Product | Poland",
+    "Sr Product Manager - Virality, Referrals & KOL | United States",
+    "Sr Product Manager - Virality, Referrals & KOL | United Kingdom",
+    "Sr Product Manager - KYT / Travel Rule  | United States",
+    "Sr Product Manager - Retention  | United States",
+    "Sr Product Manager - Retention | United Kingdom"
+   ]
   },
   {
-   "key": "ashby:mercury",
-   "name": "Mercury",
-   "ats": "ashby",
-   "segment": "Mid-size",
-   "careers": "https://jobs.ashbyhq.com/mercury",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.1,
+   "key": "workday:mastercard/CorporateCareers",
+   "name": "Mastercard",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 50.0,
    "ok": true,
    "error": null,
-   "total": 0,
-   "matched": 0
+   "total": 1,
+   "matched": 0,
+   "near_misses": [
+    "Analyst, Product Delivery | Mexico City, Mexico"
+   ]
   },
   {
    "key": "greenhouse:moniepoint",
@@ -410,12 +250,15 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/moniepoint",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 6.2,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.2,
    "ok": true,
    "error": null,
    "total": 69,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Lead, Products Audit | Remote, Nigeria"
+   ]
   },
   {
    "key": "lever:nium",
@@ -423,12 +266,34 @@
    "ats": "lever",
    "segment": "Mid-size",
    "careers": "https://jobs.lever.co/nium",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.7,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.6,
    "ok": true,
    "error": null,
    "total": 37,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Director, Product Management (Card Issuing) | Malta",
+    "Senior Product and Regulatory Counsel (APAC & Middle East) | Singapore",
+    "Sr Product Manager - Payments Platform | Bangalore",
+    "Staff Product Manager  – Digital Assets | Bangalore",
+    "Staff Product Manager  – Digital Assets | Singapore",
+    "Vice President - Product | San Francisco"
+   ]
+  },
+  {
+   "key": "workday:ntrs/northerntrust",
+   "name": "Northern Trust",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 42.2,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "greenhouse:payoneer",
@@ -436,12 +301,37 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/payoneer",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.5,
    "ok": true,
    "error": null,
    "total": 97,
-   "matched": 1
+   "matched": 1,
+   "near_misses": [
+    "Director of Product Management - MIS | Herzliya, Tel Aviv District, Israel",
+    "Head of Product, PAYO Digital Bank - Stablecoin | Remote, US",
+    "Principal Product Manager - AI Agent Platform | Herzliya, Tel Aviv District, Israel",
+    "Principal Product Strategy & Operations Manager | Herzliya, Tel Aviv District, Israel",
+    "Senior Data Product Manager - Temp position | Herzliya, Tel Aviv District, Israel",
+    "Senior Product Manager - Mobile App | Herzliya, Tel Aviv District, Israel",
+    "Senior Product Manager - Security - Temp position | Herzliya, Tel Aviv District, Israel",
+    "Senior Product Manager   | Herzliya, Tel Aviv District, Israel",
+    "Senior Product Marketing Manager | Herzliya, Tel Aviv District, Israel"
+   ]
+  },
+  {
+   "key": "workday:paypal/jobs",
+   "name": "PayPal",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://paypal.wd1.myworkdayjobs.com/jobs",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 46.6,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "lever:paytm",
@@ -449,12 +339,26 @@
    "ats": "lever",
    "segment": "Large",
    "careers": "https://jobs.lever.co/paytm",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 13.0,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 8.6,
    "ok": true,
    "error": null,
    "total": 189,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Deputy General Manager - Product Analyst Lead | Noida, Uttar Pradesh",
+    "PPSL - Product Management - P4B (Experience : 6-9 yrs) | Noida, Uttar Pradesh",
+    "Product Analytics - UPI Product | Experience : 3-5 yrs | Noida, Uttar Pradesh",
+    "Product Management -  UPI Growth | Noida, Uttar Pradesh",
+    "Product Management - Ads Product | Experience : 3-8 yrs | Bangalore, Karnataka",
+    "Product Management - AI Payments | Noida, Uttar Pradesh",
+    "Product Management - Data Product | Experience : 5-8 yrs | Bengaluru, Karnataka",
+    "Product Management - Lending Product (CIR) | Experience : 5 -12 yrs | Noida, Uttar Pradesh",
+    "Product Management - Lending Product (LMS) | Experience : 5 -12 yrs | Noida, Uttar Pradesh",
+    "Product Management - Lending Product | Experience : 4 -8 yrs | Noida, Uttar Pradesh",
+    "Product Management - Payment Product | Experience : 5-8 yrs | Noida, Uttar Pradesh",
+    "Product Management - Paytm Insurance I Exp - 3 to 6 Years | Noida, Uttar Pradesh"
+   ]
   },
   {
    "key": "ashby:ramp",
@@ -462,12 +366,26 @@
    "ats": "ashby",
    "segment": "Mid-size",
    "careers": "https://jobs.ashbyhq.com/ramp",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.4,
    "ok": true,
    "error": null,
    "total": 187,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Product Designer | New York, NY (HQ)",
+    "Product Marketing Manager - General (All Levels) | New York, NY (HQ)",
+    "Software Engineer, Security, Product | New York, NY (HQ)",
+    "Software Engineer, Production Engineering | New York, NY (HQ)",
+    "Senior Product Partnerships Manager | New York, NY (HQ)",
+    "Director, Product Design | New York, NY (HQ)",
+    "Manager, Procurement Product Activation | San Francisco, CA",
+    "Senior Software Engineer, Product Foundations | Remote (US)",
+    "Product Operations | Procurement | New York, NY (HQ)",
+    "Principal Product Designer, Design Systems Lead | New York, NY (HQ)",
+    "Software Engineer, Forward Deployed, Enterprise Product | New York, NY (HQ)",
+    "Product Operations | General Builder (All Levels) | New York, NY (HQ)"
+   ]
   },
   {
    "key": "greenhouse:razorpaysoftwareprivatelimited",
@@ -475,12 +393,17 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.1,
    "ok": true,
    "error": null,
    "total": 16,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Product Manager II | Bengaluru",
+    "Product Manager II - AI  | Bengaluru",
+    "Senior Product Manager | Bengaluru"
+   ]
   },
   {
    "key": "remoteok",
@@ -514,12 +437,38 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/ripple",
-   "checked_at": "2026-12-09T06:02:03+00:00",
+   "checked_at": "2026-12-09T06:04:13+00:00",
    "seconds": 0.3,
    "ok": true,
    "error": null,
    "total": 99,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Director, Product Management, On-chain Payments | San Francisco, CA, United States",
+    "Manager, HR Business Partner, Engineering and Product  | San Francisco, CA, United States",
+    "Product Marketing Manager | New York, NY, United States",
+    "Product Marketing Manager | Chicago, Illinois, United States",
+    "Product Operations Specialist | Singapore",
+    "Senior Staff Product Manager, Trust Platform  | San Francisco, CA, United States",
+    "Senior Staff Security Engineer, Product Security | New York, NY, United States",
+    "Senior Staff Security Engineer, Product Security | Chicago, Illinois, United States",
+    "Senior Staff Security Engineer, Product Security | San Francisco, CA, United States",
+    "Staff Product Manager, Tokenization | New York, NY, United States"
+   ]
+  },
+  {
+   "key": "workday:statestreet/Global",
+   "name": "State Street",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://statestreet.wd1.myworkdayjobs.com/Global",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 46.2,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "greenhouse:stripe",
@@ -527,12 +476,26 @@
    "ats": "greenhouse",
    "segment": "Large",
    "careers": "https://job-boards.greenhouse.io/stripe",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.4,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 0.8,
    "ok": true,
    "error": null,
    "total": 738,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Account Executive Product - Billing (Japanese Fluency)  | Japan, Tokyo",
+    "Account Executive, Product - Buy Now Pay Later (AUNZ) | Sydney",
+    "Account Executive Product, Crypto/Stablecoins - Hunter | SF, NYC",
+    "Account Executive Product, Crypto/Stablecoins - Hunter | NYC, SF",
+    "Account Executive Product - Fraud & Risk  | London OR Dublin",
+    "Account Executive Product - Fraud & Risk  | Chicago, Seattle, NYC, San Francisco, Remote ",
+    "Account Executive Product, Fraud & Risk (AUNZ) | Australia",
+    "Account Executive Product, Fraud & Risk (Mandarin-speaking) | Singapore",
+    "Account Executive, Product (Global Payouts - Hunter) | London OR Dublin",
+    "Account Executive Product - Global Selling | Sydney Or Melbourne",
+    "Account Executive Product - Issuing & Treasury  | London",
+    "Account Executive, Product - Issuing & Treasury (Grower) | US-San Francisco, US- New York, US-Chicago"
+   ]
   },
   {
    "key": "greenhouse:tide",
@@ -540,25 +503,40 @@
    "ats": "greenhouse",
    "segment": "Mid-size",
    "careers": "https://job-boards.greenhouse.io/tide",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.2,
-   "ok": true,
-   "error": null,
-   "total": 86,
-   "matched": 0
-  },
-  {
-   "key": "smartrecruiters:Visa",
-   "name": "Visa",
-   "ats": "smartrecruiters",
-   "segment": "Large",
-   "careers": "https://jobs.smartrecruiters.com/Visa",
-   "checked_at": "2026-12-09T06:02:03+00:00",
+   "checked_at": "2026-12-09T06:04:13+00:00",
    "seconds": 0.3,
    "ok": true,
    "error": null,
+   "total": 86,
+   "matched": 0,
+   "near_misses": [
+    "Engineer, Product Security - 3 | India, Delhi NCR",
+    "Head of Product, Credit Outcome | India, Bengaluru",
+    "Head of Product, Credit Outcome | India, Hyderabad",
+    "Head of Product, Credit Outcome | India, Delhi NCR",
+    "Lead Product Analyst | India, Bengaluru; India, Delhi NCR; India, Hyderabad",
+    "Lead Product Designer | India, Bengaluru; India, Delhi NCR; India, Hyderabad",
+    "Lead Product Manager | United Kingdom",
+    "Principal Product Security Engineer | United Kingdom",
+    "Product Design Manager | United Kingdom",
+    "Senior Product Analyst | India, Delhi NCR",
+    "Senior Product Manager, Ongoing Monitoring | India, Hyderabad",
+    "Senior Staff Product Designer | United Kingdom"
+   ]
+  },
+  {
+   "key": "workday:transunion/TransUnion",
+   "name": "TransUnion",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://transunion.wd5.myworkdayjobs.com/TransUnion",
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 20.0,
+   "ok": true,
+   "error": null,
    "total": 0,
-   "matched": 0
+   "matched": 0,
+   "near_misses": []
   },
   {
    "key": "lever:zeta",
@@ -566,15 +544,100 @@
    "ats": "lever",
    "segment": "Mid-size",
    "careers": "https://jobs.lever.co/zeta",
-   "checked_at": "2026-12-09T06:02:03+00:00",
-   "seconds": 0.2,
+   "checked_at": "2026-12-09T06:04:13+00:00",
+   "seconds": 1.7,
    "ok": true,
    "error": null,
    "total": 37,
-   "matched": 0
+   "matched": 0,
+   "near_misses": [
+    "Director -  Product and Solutions Engineering | East Coast",
+    "Product Manager II | Bangalore",
+    "Product Manager II | Bangalore - EC",
+    "Product Security Engineer II | Hyderabad",
+    "Vice President, Product and Solutions Engineering | East Coast"
+   ]
   }
  ],
  "manual": [
+  {
+   "name": "Jar",
+   "segment": "Startup",
+   "domain": "Savings, digital gold",
+   "careers": "https://www.myjar.app/"
+  },
+  {
+   "name": "Upstox",
+   "segment": "Mid-size",
+   "domain": "Broking, wealth",
+   "careers": "https://upstox.com/careers/"
+  },
+  {
+   "name": "PayU",
+   "segment": "Large",
+   "domain": "Payments, lending",
+   "careers": "https://corporate.payu.com/careers/"
+  },
+  {
+   "name": "Setu",
+   "segment": "Startup",
+   "domain": "Banking APIs",
+   "careers": "https://setu.co/careers"
+  },
+  {
+   "name": "Plaid",
+   "segment": "Mid-size",
+   "domain": "Open banking",
+   "careers": "https://plaid.com/careers/"
+  },
+  {
+   "name": "PhonePe",
+   "segment": "Large",
+   "domain": "Payments, UPI",
+   "careers": "https://www.phonepe.com/careers/"
+  },
+  {
+   "name": "Aspire",
+   "segment": "Mid-size",
+   "domain": "SME banking",
+   "careers": "https://aspireapp.com/careers"
+  },
+  {
+   "name": "Bluevine",
+   "segment": "Mid-size",
+   "domain": "SME banking",
+   "careers": "https://www.bluevine.com/careers"
+  },
+  {
+   "name": "Checkout.com",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "careers": "https://www.checkout.com/careers"
+  },
+  {
+   "name": "Airwallex",
+   "segment": "Mid-size",
+   "domain": "Cross-border payments",
+   "careers": "https://www.airwallex.com/careers"
+  },
+  {
+   "name": "Circle",
+   "segment": "Large",
+   "domain": "Stablecoins, payments",
+   "careers": "https://www.circle.com/careers"
+  },
+  {
+   "name": "Deel",
+   "segment": "Mid-size",
+   "domain": "Global payroll",
+   "careers": "https://www.deel.com/careers/"
+  },
+  {
+   "name": "Visa",
+   "segment": "Large",
+   "domain": "Card network",
+   "careers": "https://corporate.visa.com/en/jobs/"
+  },
   {
    "name": "JPMorgan Chase",
    "segment": "Large",
