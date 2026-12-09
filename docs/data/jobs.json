@@ -1,1 +1,30 @@
-{"generated_at": null, "jobs": []}
+{
+ "generated_at": "2026-12-09T06:02:03+00:00",
+ "counts": {
+  "jobs": 1,
+  "new_this_run": 1,
+  "sources_ok": 21,
+  "sources_failed": 23,
+  "manual_companies": 49
+ },
+ "jobs": [
+  {
+   "id": "greenhouse:payoneer:7988148",
+   "source_key": "greenhouse:payoneer",
+   "title": "Product Analyst",
+   "role_type": "Product Analyst",
+   "company": "Payoneer",
+   "segment": "Large",
+   "domain": "Cross-border payments",
+   "location": "Gurugram, India",
+   "location_type": "India",
+   "experience": "3+ yrs",
+   "posted": "2026-07-13",
+   "first_seen": "2026-12-09T06:02:03+00:00",
+   "last_seen": "2026-12-09T06:02:03+00:00",
+   "url": "https://www.payoneer.com/careers/position/7988148/?gh_jid=7988148",
+   "source": "Greenhouse",
+   "via_aggregator": false
+  }
+ ]
+}

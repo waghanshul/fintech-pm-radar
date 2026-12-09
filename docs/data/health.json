@@ -1,1 +1,873 @@
-{"generated_at": null, "sources": [], "manual": []}
+{
+ "generated_at": "2026-12-09T06:02:03+00:00",
+ "sources": [
+  {
+   "key": "adzuna",
+   "name": "Adzuna India (all job sites)",
+   "ats": "adzuna",
+   "segment": "Unknown",
+   "careers": "",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.0,
+   "ok": false,
+   "error": "skipped: add ADZUNA_APP_ID and ADZUNA_APP_KEY secrets to enable",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:airwallex",
+   "name": "Airwallex",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/airwallex",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.2,
+   "ok": false,
+   "error": "network: [Errno -2] Name or service not known",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:aspire",
+   "name": "Aspire",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/aspire",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.3,
+   "ok": false,
+   "error": "network: [Errno -2] Name or service not known",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:blackrock/BlackRock_Professional",
+   "name": "BlackRock",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.1,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:bluevine",
+   "name": "Bluevine",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/bluevine",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.2,
+   "ok": false,
+   "error": "network: [Errno -2] Name or service not known",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:broadridge/Careers",
+   "name": "Broadridge",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://broadridge.wd5.myworkdayjobs.com/Careers",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 7.5,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:checkoutcom",
+   "name": "Checkout.com",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/checkoutcom",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.2,
+   "ok": false,
+   "error": "network: [Errno -2] Name or service not known",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:circle",
+   "name": "Circle",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/circle",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.2,
+   "ok": false,
+   "error": "network: [Errno -2] Name or service not known",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:citi/2",
+   "name": "Citi",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://citi.wd5.myworkdayjobs.com/2",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 8.2,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:db/DBWebsite",
+   "name": "Deutsche Bank",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://db.wd3.myworkdayjobs.com/DBWebsite",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.9,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:equifax/External",
+   "name": "Equifax",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://equifax.wd5.myworkdayjobs.com/External",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 7.0,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:fiserv/EXT",
+   "name": "Fiserv",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://fiserv.wd5.myworkdayjobs.com/EXT",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 10.1,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "lever:jar-app",
+   "name": "Jar",
+   "ats": "lever",
+   "segment": "Startup",
+   "careers": "https://jobs.lever.co/jar-app",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 1.2,
+   "ok": false,
+   "error": "HTTP 404",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:mastercard/CorporateCareers",
+   "name": "Mastercard",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.1,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:ntrs/northerntrust",
+   "name": "Northern Trust",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://ntrs.wd1.myworkdayjobs.com/northerntrust",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.1,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:paypal/jobs",
+   "name": "PayPal",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://paypal.wd1.myworkdayjobs.com/jobs",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.1,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "lever:payu",
+   "name": "PayU",
+   "ats": "lever",
+   "segment": "Large",
+   "careers": "https://jobs.lever.co/payu",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.8,
+   "ok": false,
+   "error": "HTTP 404",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:phonepe",
+   "name": "PhonePe",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/phonepe",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.2,
+   "ok": false,
+   "error": "network: [Errno -2] Name or service not known",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "lever:plaid",
+   "name": "Plaid",
+   "ats": "lever",
+   "segment": "Mid-size",
+   "careers": "https://jobs.lever.co/plaid",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.9,
+   "ok": false,
+   "error": "HTTP 404",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "lever:setu",
+   "name": "Setu",
+   "ats": "lever",
+   "segment": "Startup",
+   "careers": "https://jobs.lever.co/setu",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 1.0,
+   "ok": false,
+   "error": "HTTP 404",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:statestreet/Global",
+   "name": "State Street",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://statestreet.wd1.myworkdayjobs.com/Global",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 7.3,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "workday:transunion/TransUnion",
+   "name": "TransUnion",
+   "ats": "workday",
+   "segment": "Large",
+   "careers": "https://transunion.wd5.myworkdayjobs.com/TransUnion",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 7.3,
+   "ok": false,
+   "error": "HTTP 429",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "lever:upstox",
+   "name": "Upstox",
+   "ats": "lever",
+   "segment": "Mid-size",
+   "careers": "https://jobs.lever.co/upstox",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.8,
+   "ok": false,
+   "error": "HTTP 404",
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:brex",
+   "name": "Brex",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/brex",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.5,
+   "ok": true,
+   "error": null,
+   "total": 264,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:coinbase",
+   "name": "Coinbase",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/coinbase",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.4,
+   "ok": true,
+   "error": null,
+   "total": 255,
+   "matched": 0
+  },
+  {
+   "key": "lever:cred",
+   "name": "CRED",
+   "ats": "lever",
+   "segment": "Mid-size",
+   "careers": "https://jobs.lever.co/cred",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.1,
+   "ok": true,
+   "error": null,
+   "total": 10,
+   "matched": 0
+  },
+  {
+   "key": "ashby:deel",
+   "name": "Deel",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/deel",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.1,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "lever:epifi",
+   "name": "Fi Money",
+   "ats": "lever",
+   "segment": "Startup",
+   "careers": "https://jobs.lever.co/epifi",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.5,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:groww",
+   "name": "Groww",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/groww",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 7.6,
+   "ok": true,
+   "error": null,
+   "total": 10,
+   "matched": 0
+  },
+  {
+   "key": "ashby:kraken.com",
+   "name": "Kraken",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/kraken.com",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.1,
+   "ok": true,
+   "error": null,
+   "total": 49,
+   "matched": 0
+  },
+  {
+   "key": "ashby:mercury",
+   "name": "Mercury",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/mercury",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.1,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:moniepoint",
+   "name": "Moniepoint",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/moniepoint",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 6.2,
+   "ok": true,
+   "error": null,
+   "total": 69,
+   "matched": 0
+  },
+  {
+   "key": "lever:nium",
+   "name": "Nium",
+   "ats": "lever",
+   "segment": "Mid-size",
+   "careers": "https://jobs.lever.co/nium",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.7,
+   "ok": true,
+   "error": null,
+   "total": 37,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:payoneer",
+   "name": "Payoneer",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/payoneer",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.4,
+   "ok": true,
+   "error": null,
+   "total": 97,
+   "matched": 1
+  },
+  {
+   "key": "lever:paytm",
+   "name": "Paytm",
+   "ats": "lever",
+   "segment": "Large",
+   "careers": "https://jobs.lever.co/paytm",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 13.0,
+   "ok": true,
+   "error": null,
+   "total": 189,
+   "matched": 0
+  },
+  {
+   "key": "ashby:ramp",
+   "name": "Ramp",
+   "ats": "ashby",
+   "segment": "Mid-size",
+   "careers": "https://jobs.ashbyhq.com/ramp",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 187,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:razorpaysoftwareprivatelimited",
+   "name": "Razorpay",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 16,
+   "matched": 0
+  },
+  {
+   "key": "remoteok",
+   "name": "Remote OK (remote jobs)",
+   "ats": "remoteok",
+   "segment": "Unknown",
+   "careers": "",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 1.0,
+   "ok": true,
+   "error": null,
+   "total": 100,
+   "matched": 0
+  },
+  {
+   "key": "remotive",
+   "name": "Remotive (remote jobs)",
+   "ats": "remotive",
+   "segment": "Unknown",
+   "careers": "",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.1,
+   "ok": true,
+   "error": null,
+   "total": 15,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:ripple",
+   "name": "Ripple",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/ripple",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 99,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:stripe",
+   "name": "Stripe",
+   "ats": "greenhouse",
+   "segment": "Large",
+   "careers": "https://job-boards.greenhouse.io/stripe",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.4,
+   "ok": true,
+   "error": null,
+   "total": 738,
+   "matched": 0
+  },
+  {
+   "key": "greenhouse:tide",
+   "name": "Tide",
+   "ats": "greenhouse",
+   "segment": "Mid-size",
+   "careers": "https://job-boards.greenhouse.io/tide",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 86,
+   "matched": 0
+  },
+  {
+   "key": "smartrecruiters:Visa",
+   "name": "Visa",
+   "ats": "smartrecruiters",
+   "segment": "Large",
+   "careers": "https://jobs.smartrecruiters.com/Visa",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.3,
+   "ok": true,
+   "error": null,
+   "total": 0,
+   "matched": 0
+  },
+  {
+   "key": "lever:zeta",
+   "name": "Zeta",
+   "ats": "lever",
+   "segment": "Mid-size",
+   "careers": "https://jobs.lever.co/zeta",
+   "checked_at": "2026-12-09T06:02:03+00:00",
+   "seconds": 0.2,
+   "ok": true,
+   "error": null,
+   "total": 37,
+   "matched": 0
+  }
+ ],
+ "manual": [
+  {
+   "name": "JPMorgan Chase",
+   "segment": "Large",
+   "domain": "Bank (search 'Product Associate')",
+   "careers": "https://careers.jpmorgan.com/"
+  },
+  {
+   "name": "Goldman Sachs",
+   "segment": "Large",
+   "domain": "Bank (search 'Product Management Associate')",
+   "careers": "https://higher.gs.com/"
+  },
+  {
+   "name": "American Express",
+   "segment": "Large",
+   "domain": "Cards",
+   "careers": "https://www.americanexpress.com/en-us/careers/"
+  },
+  {
+   "name": "Barclays",
+   "segment": "Large",
+   "domain": "Bank",
+   "careers": "https://search.jobs.barclays/"
+  },
+  {
+   "name": "HSBC",
+   "segment": "Large",
+   "domain": "Bank",
+   "careers": "https://portal.careers.hsbc.com/careers"
+  },
+  {
+   "name": "Wells Fargo",
+   "segment": "Large",
+   "domain": "Bank",
+   "careers": "https://www.wellsfargojobs.com/"
+  },
+  {
+   "name": "BNY",
+   "segment": "Large",
+   "domain": "Bank, custody",
+   "careers": "https://www.bny.com/corporate/global/en/careers.html"
+  },
+  {
+   "name": "TIAA",
+   "segment": "Large",
+   "domain": "Retirement, asset management",
+   "careers": "https://careers.tiaa.org/"
+  },
+  {
+   "name": "Western Union",
+   "segment": "Large",
+   "domain": "Cross-border payments",
+   "careers": "https://careers.westernunion.com/"
+  },
+  {
+   "name": "Mizuho",
+   "segment": "Large",
+   "domain": "Bank",
+   "careers": "https://www.mizuhogroup.com/careers"
+  },
+  {
+   "name": "StoneX",
+   "segment": "Large",
+   "domain": "Capital markets",
+   "careers": "https://www.stonex.com/en/careers/"
+  },
+  {
+   "name": "Optiver",
+   "segment": "Large",
+   "domain": "Trading",
+   "careers": "https://optiver.com/working-at-optiver/career-opportunities/"
+  },
+  {
+   "name": "Morgan Stanley",
+   "segment": "Large",
+   "domain": "Bank",
+   "careers": "https://www.morganstanley.com/careers"
+  },
+  {
+   "name": "Standard Chartered",
+   "segment": "Large",
+   "domain": "Bank",
+   "careers": "https://www.sc.com/en/careers/"
+  },
+  {
+   "name": "Worldline",
+   "segment": "Large",
+   "domain": "Payments",
+   "careers": "https://jobs.worldline.com/"
+  },
+  {
+   "name": "Global Payments",
+   "segment": "Large",
+   "domain": "Payments",
+   "careers": "https://jobs.globalpayments.com/"
+  },
+  {
+   "name": "FIS",
+   "segment": "Large",
+   "domain": "Banking & payments tech",
+   "careers": "https://careers.fisglobal.com/"
+  },
+  {
+   "name": "Wise",
+   "segment": "Large",
+   "domain": "Cross-border payments",
+   "careers": "https://wise.jobs/"
+  },
+  {
+   "name": "Revolut",
+   "segment": "Large",
+   "domain": "Neobank",
+   "careers": "https://www.revolut.com/careers/"
+  },
+  {
+   "name": "Kotak Mahindra Bank",
+   "segment": "Large",
+   "domain": "Bank",
+   "careers": "https://www.kotak.com/en/careers.html"
+  },
+  {
+   "name": "ICICI Bank",
+   "segment": "Large",
+   "domain": "Bank",
+   "careers": "https://www.icicicareers.com/"
+  },
+  {
+   "name": "Juspay",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "careers": "https://juspay.io/careers"
+  },
+  {
+   "name": "Cashfree Payments",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "careers": "https://careers.kula.ai/cashfree"
+  },
+  {
+   "name": "slice",
+   "segment": "Mid-size",
+   "domain": "Banking, UPI credit",
+   "careers": "https://careers.kula.ai/slice"
+  },
+  {
+   "name": "Navi",
+   "segment": "Mid-size",
+   "domain": "Lending, UPI",
+   "careers": "https://navi.com/careers"
+  },
+  {
+   "name": "Pine Labs",
+   "segment": "Large",
+   "domain": "Merchant payments",
+   "careers": "https://www.pinelabs.com/careers"
+  },
+  {
+   "name": "MobiKwik",
+   "segment": "Mid-size",
+   "domain": "Payments, lending",
+   "careers": "https://www.mobikwik.com/careers"
+  },
+  {
+   "name": "BharatPe",
+   "segment": "Mid-size",
+   "domain": "Merchant payments",
+   "careers": "https://bharatpe.com/careers"
+  },
+  {
+   "name": "INDmoney",
+   "segment": "Mid-size",
+   "domain": "Wealth",
+   "careers": "https://www.indmoney.com/careers"
+  },
+  {
+   "name": "smallcase",
+   "segment": "Mid-size",
+   "domain": "Wealth",
+   "careers": "https://www.smallcase.com/careers"
+  },
+  {
+   "name": "Zerodha",
+   "segment": "Large",
+   "domain": "Broking",
+   "careers": "https://zerodha.com/careers"
+  },
+  {
+   "name": "Dhan",
+   "segment": "Mid-size",
+   "domain": "Broking (applications to careers@dhan.co)",
+   "careers": "https://dhan.co/careers"
+  },
+  {
+   "name": "Angel One",
+   "segment": "Large",
+   "domain": "Broking",
+   "careers": "https://www.angelone.in/careers"
+  },
+  {
+   "name": "Jupiter",
+   "segment": "Startup",
+   "domain": "Neobank",
+   "careers": "https://jupiter.money/careers/"
+  },
+  {
+   "name": "Easebuzz (Pune)",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "careers": "https://easebuzz.hire.trakstar.com/"
+  },
+  {
+   "name": "Falcon",
+   "segment": "Startup",
+   "domain": "Banking tech",
+   "careers": "https://falcon.keka.com/careers"
+  },
+  {
+   "name": "Signzy",
+   "segment": "Startup",
+   "domain": "KYC, onboarding",
+   "careers": "https://signzy.keka.com/careers"
+  },
+  {
+   "name": "Airpay",
+   "segment": "Mid-size",
+   "domain": "Payments",
+   "careers": "https://airpay.keka.com/careers"
+  },
+  {
+   "name": "Open",
+   "segment": "Startup",
+   "domain": "SME banking",
+   "careers": "https://openfinancial.keka.com/careers"
+  },
+  {
+   "name": "IDfy",
+   "segment": "Mid-size",
+   "domain": "KYC, risk",
+   "careers": "https://www.idfy.com/careers/"
+  },
+  {
+   "name": "M2P Fintech",
+   "segment": "Mid-size",
+   "domain": "Banking tech",
+   "careers": "https://m2pfintech.com/careers/"
+  },
+  {
+   "name": "HyperVerge",
+   "segment": "Startup",
+   "domain": "KYC, identity",
+   "careers": "https://hyperverge.co/careers/"
+  },
+  {
+   "name": "Leegality",
+   "segment": "Startup",
+   "domain": "eSign for banks (remote)",
+   "careers": "https://leegality.zohorecruit.in/jobs/careers"
+  },
+  {
+   "name": "Branch International",
+   "segment": "Mid-size",
+   "domain": "Lending (remote India)",
+   "careers": "https://branch.co/careers"
+  },
+  {
+   "name": "Perfios",
+   "segment": "Mid-size",
+   "domain": "Credit data",
+   "careers": "https://www.perfios.com/careers"
+  },
+  {
+   "name": "Credgenics",
+   "segment": "Startup",
+   "domain": "Collections",
+   "careers": "https://www.credgenics.com/careers"
+  },
+  {
+   "name": "Rupeek",
+   "segment": "Startup",
+   "domain": "Gold loans",
+   "careers": "https://rupeek.com/careers"
+  },
+  {
+   "name": "Tap Invest",
+   "segment": "Startup",
+   "domain": "Fixed income",
+   "careers": "https://www.tapinvest.in/careers"
+  },
+  {
+   "name": "50Fin",
+   "segment": "Startup",
+   "domain": "Loans against securities (careers@50fin.in)",
+   "careers": "https://www.50fin.in/"
+  }
+ ]
+}
