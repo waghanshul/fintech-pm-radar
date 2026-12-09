@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fintech PM Radar</title>
+<meta name="description" content="Early-career product roles at fintech companies: India, India-remote and global-remote.">
+<style>
+  :root {
+    --bg: #f7f7f5; --panel: #ffffff; --text: #1d1d1b; --muted: #6b6b66; --line: #e6e5e0;
+    --accent: #0f6e56; --accent-soft: #e3f2ec; --new: #b4530b; --new-soft: #fdf0e3;
+    --bad: #b42318; --bad-soft: #fdecea; --chip: #f0efea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413; --panel: #1d1d1b; --text: #ecebe6; --muted: #9c9b94; --line: #2e2e2b;
+      --accent: #4fc3a1; --accent-soft: #173229; --new: #f0a35e; --new-soft: #3a2614;
+      --bad: #f08a80; --bad-soft: #3a1b18; --chip: #272725;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+  header h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); }
+  .stats { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13px; color: var(--muted); }
+  .stat b { color: var(--text); }
+  .filters { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 14px 0 10px; margin-top: 18px;
+    display: grid; grid-template-columns: 2fr repeat(5, minmax(0, 1fr)); gap: 8px; align-items: center; }
+  .filters input[type=search], .filters select { width: 100%; padding: 8px 10px; border: 1px solid var(--line);
+    border-radius: 8px; background: var(--panel); color: var(--text); font: inherit; font-size: 14px; }
+  .toggle { display: flex; gap: 6px; align-items: center; font-size: 14px; color: var(--muted); white-space: nowrap; }
+  .count { font-size: 13px; color: var(--muted); margin: 6px 0 10px; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); font-weight: 600; background: var(--chip); }
+  tr:last-child td { border-bottom: none; }
+  tr.is-new td:first-child { box-shadow: inset 3px 0 0 var(--new); }
+  .role a { font-weight: 600; text-decoration: none; color: var(--text); }
+  .role a:hover { color: var(--accent); text-decoration: underline; }
+  .sub { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .badge { display: inline-block; font-size: 11.5px; padding: 1px 8px; border-radius: 999px; background: var(--chip); color: var(--muted); margin-right: 4px; white-space: nowrap; }
+  .badge.new { background: var(--new-soft); color: var(--new); font-weight: 600; }
+  .badge.loc { background: var(--accent-soft); color: var(--accent); }
+  .nowrap { white-space: nowrap; }
+  .empty { padding: 40px 20px; text-align: center; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  section { margin-top: 36px; }
+  section h2 { font-size: 18px; margin: 0 0 4px; }
+  section > p { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+  .links { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+  .link { display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+  .link:hover { border-color: var(--accent); }
+  .link small { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+  summary { cursor: pointer; font-weight: 600; }
+  .health td, .health th { padding: 6px 8px; font-size: 13px; }
+  .ok { color: var(--accent); } .fail { color: var(--bad); }
+  footer { margin-top: 40px; font-size: 12.5px; color: var(--muted); }
+  @media (max-width: 860px) {
+    .filters { grid-template-columns: 1fr 1fr; position: static; }
+    .filters .search { grid-column: 1 / -1; }
+    table.jobs thead { display: none; }
+    table.jobs, table.jobs tbody, table.jobs tr, table.jobs td { display: block; width: 100%; }
+    table.jobs tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+    table.jobs td { border: none; padding: 3px 12px; }
+    table.jobs td[data-label]::before { content: attr(data-label) ": "; color: var(--muted); font-size: 12.5px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Fintech PM Radar</h1>
+    <p>Early product roles at fintech companies, in India, remote in India, or global remote. Checked automatically several times a day.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="filters" role="search">
+    <input class="search" type="search" id="q" placeholder="Search role, company, domain, city…" aria-label="Search">
+    <select id="role" aria-label="Role type"><option value="">All role types</option></select>
+    <select id="loc" aria-label="Location">
+      <option value="">All locations</option>
+      <option>India</option><option>India – Remote</option><option>Global remote</option>
+    </select>
+    <select id="seg" aria-label="Company size">
+      <option value="">All company sizes</option>
+      <option>Startup</option><option>Mid-size</option><option>Large</option><option value="Unknown">Other (job sites)</option>
+    </select>
+    <select id="age" aria-label="Posted within">
+      <option value="">Posted any time</option>
+      <option value="3">Last 3 days</option><option value="7">Last 7 days</option>
+      <option value="14">Last 14 days</option><option value="30">Last 30 days</option>
+    </select>
+    <label class="toggle"><input type="checkbox" id="onlyNew"> New since last visit</label>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+
+  <section>
+    <h2>Check these by hand</h2>
+    <p>These companies' career sites have no public job feed the tracker can read, so check them directly.</p>
+    <div class="links" id="manual"></div>
+  </section>
+
+  <section>
+    <h2>Searches the tracker can't run</h2>
+    <p>LinkedIn, Naukri and similar sites don't allow automated searching. These open ready-made searches for the past week.</p>
+    <div class="links" id="external"></div>
+  </section>
+
+  <section>
+    <details id="healthBox">
+      <summary id="healthSummary">Source health</summary>
+      <div id="health"></div>
+    </details>
+  </section>
+
+  <footer>
+    Some remote listings come from <a href="https://remoteok.com" rel="noopener">Remote OK</a> and
+    <a href="https://remotive.com" rel="noopener">Remotive</a>. Experience is read from the job description and may be missing or approximate.
+    “Posted” is the date the source gives; “Found” is when this tracker first saw the role.
+    <span id="repo"></span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var LAST_VISIT_KEY = "fpr_last_visit";
+  var esc = function (s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  };
+  var safeUrl = function (u) { return /^https?:\/\//i.test(u || "") ? u : "#"; };
+  var store = {
+    get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } }
+  };
+
+  var lastVisit = store.get(LAST_VISIT_KEY);
+  var state = { jobs: [], health: null, generated: null };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function daysAgo(iso) {
+    if (!iso) return null;
+    var d = new Date(iso.length === 10 ? iso + "T00:00:00Z" : iso);
+    if (isNaN(d)) return null;
+    return Math.floor((Date.now() - d.getTime()) / 86400000);
+  }
+  function rel(iso) {
+    var n = daysAgo(iso);
+    if (n === null) return "—";
+    if (n <= 0) return "Today";
+    if (n === 1) return "Yesterday";
+    if (n < 30) return n + "d ago";
+    return iso.slice(0, 10);
+  }
+  function timeAgo(iso) {
+    var mins = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (isNaN(mins)) return "unknown";
+    if (mins < 60) return mins + " min ago";
+    var h = Math.round(mins / 60);
+    return h < 48 ? h + " h ago" : Math.round(h / 24) + " days ago";
+  }
+  function isNew(job) { return lastVisit && job.first_seen > lastVisit; }
+
+  function render() {
+    var q = $("q").value.trim().toLowerCase();
+    var role = $("role").value, loc = $("loc").value, seg = $("seg").value;
+    var age = parseInt($("age").value, 10), onlyNew = $("onlyNew").checked;
+    var rows = state.jobs.filter(function (j) {
+      if (role && j.role_type !== role) return false;
+      if (loc && j.location_type !== loc) return false;
+      if (seg && (j.segment || "Unknown") !== seg) return false;
+      if (age) {
+        var n = daysAgo(j.posted || j.first_seen);
+        if (n === null || n > age) return false;
+      }
+      if (onlyNew && !isNew(j)) return false;
+      if (q) {
+        var hay = [j.title, j.company, j.domain, j.location, j.location_type, j.role_type, j.source].join(" ").toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+    $("count").textContent = rows.length + " of " + state.jobs.length + " roles shown";
+    if (!rows.length) {
+      $("list").innerHTML = '<div class="empty">' + (state.jobs.length
+        ? "No roles match these filters."
+        : "No roles yet. The first check runs right after setup; refresh in a few minutes.") + "</div>";
+      return;
+    }
+    var html = '<table class="jobs"><thead><tr><th>Role</th><th>Company</th><th>Experience</th><th>Location</th><th>Posted</th><th>Found</th></tr></thead><tbody>';
+    rows.forEach(function (j) {
+      var fresh = isNew(j);
+      html += '<tr class="' + (fresh ? "is-new" : "") + '">' +
+        '<td class="role"><a href="' + esc(safeUrl(j.url)) + '" target="_blank" rel="noopener">' + esc(j.title) + "</a>" +
+          '<div class="sub">' + (fresh ? '<span class="badge new">New</span>' : "") + '<span class="badge">' + esc(j.role_type) + "</span>" +
+          '<span class="badge">' + esc(j.source) + "</span></div></td>" +
+        '<td data-label="Company">' + esc(j.company) + '<div class="sub">' + esc([j.segment !== "Unknown" ? j.segment : "", j.domain].filter(Boolean).join(" · ")) + "</div></td>" +
+        '<td data-label="Experience" class="nowrap">' + esc(j.experience || "Not stated") + "</td>" +
+        '<td data-label="Location"><span class="badge loc">' + esc(j.location_type) + '</span><div class="sub">' + esc(j.location) + "</div>" +
+          (j.location_type === "Global remote" ? '<div class="sub">Confirm India is eligible</div>' : "") + "</td>" +
+        '<td data-label="Posted" class="nowrap" title="' + esc(j.posted || "") + '">' + rel(j.posted) + "</td>" +
+        '<td data-label="Found" class="nowrap" title="' + esc(j.first_seen) + '">' + rel(j.first_seen) + "</td>" +
+        "</tr>";
+    });
+    $("list").innerHTML = html + "</tbody></table>";
+  }
+
+  function renderStats() {
+    var newCount = state.jobs.filter(isNew).length;
+    var h = state.health;
+    var parts = [
+      "<b>" + state.jobs.length + "</b> open roles",
+      lastVisit ? "<b>" + newCount + "</b> new since your last visit" : "First visit: new roles will be marked next time",
+      "Updated <b>" + (state.generated ? timeAgo(state.generated) : "never") + "</b>"
+    ];
+    if (h) {
+      var ok = h.sources.filter(function (s) { return s.ok; }).length;
+      parts.push("<b>" + ok + "/" + h.sources.length + "</b> sources answering");
+    }
+    $("stats").innerHTML = parts.map(function (p) { return '<span class="stat">' + p + "</span>"; }).join("");
+  }
+
+  function renderManual() {
+    var list = (state.health && state.health.manual) || [];
+    list.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    $("manual").innerHTML = list.map(function (c) {
+      return '<a class="link" href="' + esc(safeUrl(c.careers)) + '" target="_blank" rel="noopener">' + esc(c.name) +
+        "<small>" + esc([c.segment, c.domain].filter(Boolean).join(" · ")) + "</small></a>";
+    }).join("") || '<div class="sub">None.</div>';
+  }
+
+  function renderExternal() {
+    var li = "https://www.linkedin.com/jobs/search/?location=India&f_TPR=r604800&keywords=";
+    var links = [
+      ["LinkedIn: Associate Product Manager, fintech", li + encodeURIComponent('"associate product manager" fintech')],
+      ["LinkedIn: Product Analyst, payments", li + encodeURIComponent('"product analyst" payments')],
+      ["LinkedIn: Product Associate, banking", li + encodeURIComponent('"product associate" banking')],
+      ["LinkedIn: remote APM roles", "https://www.linkedin.com/jobs/search/?location=India&f_TPR=r604800&f_WT=2&keywords=" + encodeURIComponent('"associate product manager"')],
+      ["Naukri: Associate Product Manager, fintech", "https://www.naukri.com/associate-product-manager-fintech-jobs?jobAge=7"],
+      ["Wellfound: APM roles in India", "https://wellfound.com/role/l/associate-product-manager/india"],
+      ["iimjobs: APM, fintech", "https://www.iimjobs.com/search/associate-product-manager-fintech"],
+      ["Airtribe: product jobs board", "https://www.airtribe.live/jobs/product-manager"]
+    ];
+    $("external").innerHTML = links.map(function (l) {
+      return '<a class="link" href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + "<small>Opens in a new tab</small></a>";
+    }).join("");
+  }
+
+  function renderHealth() {
+    var h = state.health;
+    if (!h) { $("health").innerHTML = '<p class="sub">No health data yet.</p>'; return; }
+    var failed = h.sources.filter(function (s) { return !s.ok; });
+    $("healthSummary").textContent = "Source health: " + (h.sources.length - failed.length) + " answering, " + failed.length + " failing";
+    var html = '<table class="health"><thead><tr><th>Source</th><th>Status</th><th>Jobs read</th><th>Matched</th><th>Last checked</th></tr></thead><tbody>';
+    h.sources.forEach(function (s) {
+      html += "<tr><td>" + (s.careers ? '<a href="' + esc(safeUrl(s.careers)) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a>" : esc(s.name)) +
+        '<div class="sub">' + esc(s.ats) + "</div></td>" +
+        "<td>" + (s.ok ? '<span class="ok">OK</span>' : '<span class="fail">' + esc(s.error || "failed") + "</span>") + "</td>" +
+        "<td>" + esc(s.total) + "</td><td>" + esc(s.matched) + "</td><td>" + esc(timeAgo(s.checked_at)) + "</td></tr>";
+    });
+    $("health").innerHTML = html + "</tbody></table>";
+  }
+
+  function fillRoleOptions() {
+    var seen = {};
+    state.jobs.forEach(function (j) { seen[j.role_type] = true; });
+    Object.keys(seen).sort().forEach(function (r) {
+      var o = document.createElement("option"); o.value = r; o.textContent = r; $("role").appendChild(o);
+    });
+  }
+
+  function load(url) {
+    return fetch(url + "?v=" + Date.now(), { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error(r.status); return r.json();
+    }).catch(function () { return null; });
+  }
+
+  Promise.all([load("data/jobs.json"), load("data/health.json")]).then(function (res) {
+    var jobs = res[0], health = res[1];
+    state.jobs = (jobs && jobs.jobs) || [];
+    state.generated = jobs && jobs.generated_at;
+    state.health = health;
+    fillRoleOptions();
+    renderStats(); render(); renderManual(); renderExternal(); renderHealth();
+    store.set(LAST_VISIT_KEY, new Date().toISOString().slice(0, 19) + "+00:00");
+  });
+
+  ["q", "role", "loc", "seg", "age", "onlyNew"].forEach(function (id) {
+    $(id).addEventListener(id === "q" ? "input" : "change", render);
+  });
+
+  var m = location.hostname.match(/^([^.]+)\.github\.io$/);
+  if (m) {
+    var repo = location.pathname.split("/")[1];
+    $("repo").innerHTML = ' Code and company list: <a href="https://github.com/' + esc(m[1]) + "/" + esc(repo) + '">github.com/' + esc(m[1]) + "/" + esc(repo) + "</a>.";
+  }
+})();
+</script>
+</body>
+</html>
