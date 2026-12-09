@@ -32,7 +32,7 @@ HEALTH_FILE = DATA_DIR / "health.json"
 
 SOURCE_LABELS = {
     "greenhouse": "Greenhouse", "lever": "Lever", "ashby": "Ashby", "workday": "Workday",
-    "smartrecruiters": "SmartRecruiters", "adzuna": "Adzuna", "remotive": "Remotive", "remoteok": "Remote OK",
+    "smartrecruiters": "SmartRecruiters", "workable": "Workable", "adzuna": "Adzuna", "remotive": "Remotive", "remoteok": "Remote OK",
 }
 KEEP_UNCHECKED_DAYS = 21  # drop a job if its source has not confirmed it for this long
 
@@ -70,6 +70,8 @@ def career_url(company: dict) -> str:
         return f"https://{company['host']}/{company['site']}"
     if ats == "smartrecruiters":
         return f"https://jobs.smartrecruiters.com/{company['slug']}"
+    if ats == "workable":
+        return f"https://apply.workable.com/{company['slug']}/"
     return ""
 
 

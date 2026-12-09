@@ -1,0 +1,410 @@
+# Master list of fintech companies that hire product people.
+# Format: Company | segment (Startup / Mid-size / Large) | category | domain | region (India / Global)
+# Discovery (scraper/probe.py) checks each one for a readable job feed; the rest become career-page links.
+
+# ---------- Indian banks ----------
+State Bank of India | Large | Bank | Public sector bank | India
+HDFC Bank | Large | Bank | Private bank | India
+ICICI Bank | Large | Bank | Private bank | India
+Axis Bank | Large | Bank | Private bank | India
+Kotak Mahindra Bank | Large | Bank | Private bank | India
+IndusInd Bank | Large | Bank | Private bank | India
+Yes Bank | Large | Bank | Private bank | India
+IDFC FIRST Bank | Large | Bank | Private bank | India
+Federal Bank | Large | Bank | Private bank | India
+RBL Bank | Mid-size | Bank | Private bank | India
+Bandhan Bank | Mid-size | Bank | Private bank | India
+Bank of Baroda | Large | Bank | Public sector bank | India
+Punjab National Bank | Large | Bank | Public sector bank | India
+Canara Bank | Large | Bank | Public sector bank | India
+Union Bank of India | Large | Bank | Public sector bank | India
+DBS Bank | Large | Bank | Digital bank (India + global) | Global
+South Indian Bank | Mid-size | Bank | Private bank | India
+Karnataka Bank | Mid-size | Bank | Private bank | India
+CSB Bank | Mid-size | Bank | Private bank | India
+
+# ---------- Small finance banks ----------
+AU Small Finance Bank | Large | Small finance bank | Small finance bank | India
+Equitas Small Finance Bank | Mid-size | Small finance bank | Small finance bank | India
+Ujjivan Small Finance Bank | Mid-size | Small finance bank | Small finance bank | India
+Jana Small Finance Bank | Mid-size | Small finance bank | Small finance bank | India
+Suryoday Small Finance Bank | Mid-size | Small finance bank | Small finance bank | India
+ESAF Small Finance Bank | Mid-size | Small finance bank | Small finance bank | India
+Utkarsh Small Finance Bank | Mid-size | Small finance bank | Small finance bank | India
+Capital Small Finance Bank | Mid-size | Small finance bank | Small finance bank | India
+Unity Small Finance Bank | Mid-size | Small finance bank | Small finance bank | India
+Shivalik Small Finance Bank | Startup | Small finance bank | Small finance bank | India
+
+# ---------- Payments banks ----------
+Airtel Payments Bank | Large | Payments bank | Payments bank | India
+India Post Payments Bank | Large | Payments bank | Payments bank | India
+Fino Payments Bank | Mid-size | Payments bank | Payments bank | India
+Jio Payments Bank | Mid-size | Payments bank | Payments bank | India
+NSDL Payments Bank | Mid-size | Payments bank | Payments bank | India
+
+# ---------- NBFCs and lenders ----------
+Bajaj Finance | Large | Lending | NBFC | India
+Bajaj Finserv | Large | Lending | Financial services | India
+Tata Capital | Large | Lending | NBFC | India
+Aditya Birla Capital | Large | Lending | Financial services | India
+Mahindra Finance | Large | Lending | NBFC | India
+Shriram Finance | Large | Lending | NBFC | India
+Muthoot Finance | Large | Lending | Gold loans | India
+Poonawalla Fincorp | Large | Lending | NBFC | India
+L&T Finance | Large | Lending | NBFC | India
+Piramal Finance | Large | Lending | NBFC | India
+Hero FinCorp | Large | Lending | NBFC | India
+IIFL Finance | Large | Lending | NBFC | India
+Cholamandalam Finance | Large | Lending | NBFC | India
+SMFG India Credit | Large | Lending | NBFC | India
+Northern Arc | Mid-size | Lending | Debt platform | India
+Vivriti Capital | Mid-size | Lending | Debt platform | India
+Ugro Capital | Mid-size | Lending | SME lending | India
+Clix Capital | Mid-size | Lending | NBFC | India
+Kinara Capital | Mid-size | Lending | SME lending | India
+Aye Finance | Mid-size | Lending | SME lending | India
+Lendingkart | Mid-size | Lending | SME lending | India
+Indifi | Startup | Lending | SME lending | India
+FlexiLoans | Startup | Lending | SME lending | India
+KreditBee | Mid-size | Lending | Consumer lending | India
+Moneyview | Mid-size | Lending | Consumer lending | India
+Fibe | Mid-size | Lending | Consumer lending | India
+Kissht | Mid-size | Lending | Consumer lending | India
+CASHe | Startup | Lending | Consumer lending | India
+Prefr | Startup | Lending | Consumer lending | India
+Stashfin | Mid-size | Lending | Consumer lending | India
+mPokket | Startup | Lending | Student lending | India
+Navi | Mid-size | Lending | Lending, UPI | India
+Branch International | Mid-size | Lending | Consumer lending (remote India) | Global
+Avanse | Mid-size | Lending | Education loans | India
+Credila | Mid-size | Lending | Education loans | India
+Rupeek | Startup | Lending | Gold loans | India
+indiagold | Startup | Lending | Gold loans | India
+Credgenics | Startup | Lending | Collections | India
+Spocto | Startup | Lending | Collections | India
+KredX | Startup | Lending | Invoice financing | India
+C2FO | Mid-size | Lending | Working capital | Global
+M1xchange | Startup | Lending | TReDS | India
+Vayana | Startup | Lending | Supply chain finance | India
+Yubi | Mid-size | Lending | Debt markets | India
+Lentra | Startup | Lending | Lending infra | India
+FinBox | Startup | Lending | Lending infra | India
+Scienaptic | Startup | Lending | Credit decisioning | Global
+
+# ---------- Payments ----------
+NPCI | Large | Payments | UPI, RuPay | India
+Razorpay | Mid-size | Payments | Payment gateway | India
+Cashfree | Mid-size | Payments | Payment gateway | India
+PhonePe | Large | Payments | UPI, payments | India
+Paytm | Large | Payments | Payments, lending | India
+CRED | Mid-size | Payments | Payments, credit | India
+MobiKwik | Mid-size | Payments | Wallet, lending | India
+BharatPe | Mid-size | Payments | Merchant payments | India
+Pine Labs | Large | Payments | Merchant payments | India
+Juspay | Mid-size | Payments | Payment orchestration | India
+PayU | Large | Payments | Payments, lending | India
+Easebuzz | Mid-size | Payments | Payment gateway | India
+Instamojo | Startup | Payments | Payments | India
+Airpay | Mid-size | Payments | Payments | India
+Mswipe | Mid-size | Payments | Merchant payments | India
+Innoviti | Startup | Payments | Merchant payments | India
+Infibeam Avenues | Large | Payments | CCAvenue | India
+BillDesk | Large | Payments | Bill payments | India
+PayNearby | Mid-size | Payments | Assisted payments | India
+Spice Money | Mid-size | Payments | Assisted payments | India
+Eko | Startup | Payments | Assisted payments | India
+Mintoak | Startup | Payments | Merchant payments | India
+Zaggle | Mid-size | Payments | Spend management | India
+EnKash | Startup | Payments | Corporate cards | India
+Karbon Card | Startup | Payments | Corporate cards | India
+Volopay | Startup | Payments | Spend management | Global
+Skydo | Startup | Payments | Cross-border payments | India
+Xflow | Startup | Payments | Cross-border payments | India
+Zolve | Startup | Payments | Cross-border banking | Global
+TerraPay | Mid-size | Payments | Cross-border payments | Global
+Jar | Startup | Payments | Savings, digital gold | India
+FamPay | Startup | Payments | Teen payments | India
+Junio | Startup | Payments | Teen payments | India
+Simpl | Mid-size | Payments | BNPL | India
+Snapmint | Startup | Payments | BNPL | India
+Uni Cards | Startup | Payments | Credit cards | India
+OneCard | Mid-size | Payments | Credit cards | India
+Kiwi | Startup | Payments | UPI credit | India
+Scapia | Startup | Payments | Travel credit card | India
+slice | Mid-size | Payments | Banking, UPI credit | India
+Jupiter Money | Startup | Payments | Neobank | India
+Fi Money | Startup | Payments | Neobank | India
+Niyo | Startup | Payments | Neobank | India
+Freo | Startup | Payments | Neobank | India
+Open Financial | Startup | Payments | SME banking | India
+Khatabook | Mid-size | Payments | SME tools | India
+OkCredit | Startup | Payments | SME tools | India
+Vyapar | Startup | Payments | SME tools | India
+Refyne | Startup | Payments | Earned wage access | India
+
+# ---------- Banking tech / infrastructure ----------
+M2P Fintech | Mid-size | Banking tech | Banking infra | India
+Zeta | Mid-size | Banking tech | Banking infra | India
+Setu | Startup | Banking tech | Banking APIs | India
+Decentro | Startup | Banking tech | Banking APIs | India
+Falcon | Startup | Banking tech | Card and credit infra | India
+Hyperface | Startup | Banking tech | Card infra | India
+Card91 | Startup | Banking tech | Card infra | India
+Neokred | Startup | Banking tech | Banking infra | India
+Yap | Startup | Banking tech | Card infra | India
+Perfios | Mid-size | Banking tech | Credit data | India
+Infosys Finacle | Large | Banking tech | Core banking | India
+Nucleus Software | Mid-size | Banking tech | Lending software | India
+Intellect Design Arena | Large | Banking tech | Banking software | India
+Temenos | Large | Banking tech | Core banking | Global
+Finastra | Large | Banking tech | Banking software | Global
+Thought Machine | Mid-size | Banking tech | Core banking | Global
+Mambu | Mid-size | Banking tech | Core banking | Global
+Backbase | Mid-size | Banking tech | Digital banking | Global
+Zafin | Mid-size | Banking tech | Banking pricing | Global
+nCino | Large | Banking tech | Banking cloud | Global
+Q2 | Large | Banking tech | Digital banking | Global
+Galileo | Mid-size | Banking tech | Card processing | Global
+Thredd | Mid-size | Banking tech | Card processing | Global
+Lithic | Startup | Banking tech | Card issuing | Global
+Highnote | Startup | Banking tech | Card issuing | Global
+Marqeta | Large | Banking tech | Card issuing | Global
+Unit | Startup | Banking tech | Banking as a service | Global
+Synctera | Startup | Banking tech | Banking as a service | Global
+Treasury Prime | Startup | Banking tech | Banking as a service | Global
+Modern Treasury | Startup | Banking tech | Payments ops | Global
+Solaris | Mid-size | Banking tech | Banking as a service | Global
+Pismo | Mid-size | Banking tech | Core banking (Visa) | Global
+Tink | Mid-size | Banking tech | Open banking | Global
+TrueLayer | Mid-size | Banking tech | Open banking | Global
+Plaid | Mid-size | Banking tech | Open banking | Global
+GoCardless | Mid-size | Banking tech | Bank payments | Global
+
+# ---------- KYC, identity, risk, regtech ----------
+Signzy | Startup | KYC & RegTech | KYC | India
+HyperVerge | Startup | KYC & RegTech | KYC, identity | India
+IDfy | Mid-size | KYC & RegTech | KYC, risk | India
+Bureau | Startup | KYC & RegTech | Identity, fraud | India
+Digio | Startup | KYC & RegTech | eSign, KYC | India
+Leegality | Startup | KYC & RegTech | eSign (remote) | India
+Protean eGov | Large | KYC & RegTech | Identity, tax infra | India
+CAMS | Large | KYC & RegTech | Fund registrar | India
+KFintech | Large | KYC & RegTech | Fund registrar | India
+CDSL | Large | KYC & RegTech | Depository | India
+NSDL | Large | KYC & RegTech | Depository | India
+TransUnion CIBIL | Large | KYC & RegTech | Credit bureau | India
+CRIF High Mark | Mid-size | KYC & RegTech | Credit bureau | India
+Experian | Large | KYC & RegTech | Credit bureau | Global
+Equifax | Large | KYC & RegTech | Credit bureau | Global
+TransUnion | Large | KYC & RegTech | Credit bureau | Global
+Crisil | Large | KYC & RegTech | Ratings, analytics | India
+Tartan | Startup | KYC & RegTech | Data APIs | India
+Finvu | Startup | KYC & RegTech | Account aggregator | India
+OneMoney | Startup | KYC & RegTech | Account aggregator | India
+Persona | Mid-size | KYC & RegTech | Identity | Global
+Alloy | Mid-size | KYC & RegTech | Identity, fraud | Global
+Socure | Mid-size | KYC & RegTech | Identity | Global
+Sardine | Startup | KYC & RegTech | Fraud | Global
+Sumsub | Mid-size | KYC & RegTech | KYC | Global
+Jumio | Mid-size | KYC & RegTech | Identity | Global
+Onfido | Mid-size | KYC & RegTech | KYC | Global
+ComplyAdvantage | Mid-size | KYC & RegTech | AML | Global
+Feedzai | Mid-size | KYC & RegTech | Fraud | Global
+Featurespace | Mid-size | KYC & RegTech | Fraud | Global
+Hawk AI | Startup | KYC & RegTech | AML | Global
+Unit21 | Startup | KYC & RegTech | Fraud, AML | Global
+Chainalysis | Mid-size | KYC & RegTech | Crypto compliance | Global
+
+# ---------- Wealth, broking, exchanges ----------
+Zerodha | Large | Wealth & broking | Broking | India
+Groww | Large | Wealth & broking | Wealth, broking | India
+Upstox | Mid-size | Wealth & broking | Broking | India
+Angel One | Large | Wealth & broking | Broking | India
+Dhan | Mid-size | Wealth & broking | Broking | India
+5paisa | Mid-size | Wealth & broking | Broking | India
+Paytm Money | Mid-size | Wealth & broking | Broking | India
+INDmoney | Mid-size | Wealth & broking | Wealth | India
+smallcase | Mid-size | Wealth & broking | Wealth | India
+Kuvera | Startup | Wealth & broking | Wealth | India
+Scripbox | Startup | Wealth & broking | Wealth | India
+ET Money | Startup | Wealth & broking | Wealth | India
+Dezerv | Startup | Wealth & broking | Wealth | India
+Wint Wealth | Startup | Wealth & broking | Fixed income | India
+Grip Invest | Startup | Wealth & broking | Fixed income | India
+Jiraaf | Startup | Wealth & broking | Fixed income | India
+Stable Money | Startup | Wealth & broking | Fixed deposits | India
+Tap Invest | Startup | Wealth & broking | Fixed income | India
+50Fin | Startup | Wealth & broking | Loans against securities | India
+Sensibull | Startup | Wealth & broking | Trading tools | India
+Fyers | Mid-size | Wealth & broking | Broking | India
+Motilal Oswal | Large | Wealth & broking | Broking, wealth | India
+ICICI Securities | Large | Wealth & broking | Broking | India
+HDFC Securities | Large | Wealth & broking | Broking | India
+Kotak Securities | Large | Wealth & broking | Broking | India
+Nuvama | Large | Wealth & broking | Wealth | India
+360 ONE | Large | Wealth & broking | Wealth | India
+Univest | Startup | Wealth & broking | Investing | India
+Fisdom | Startup | Wealth & broking | Wealth | India
+NSE | Large | Wealth & broking | Stock exchange | India
+BSE | Large | Wealth & broking | Stock exchange | India
+MCX | Large | Wealth & broking | Commodity exchange | India
+Robinhood | Large | Wealth & broking | Broking | Global
+Charles Schwab | Large | Wealth & broking | Broking | Global
+Fidelity Investments | Large | Wealth & broking | Asset management | Global
+Vanguard | Large | Wealth & broking | Asset management | Global
+BlackRock | Large | Wealth & broking | Asset management | Global
+Franklin Templeton | Large | Wealth & broking | Asset management | Global
+Invesco | Large | Wealth & broking | Asset management | Global
+T. Rowe Price | Large | Wealth & broking | Asset management | Global
+Addepar | Mid-size | Wealth & broking | Wealth tech | Global
+Envestnet | Large | Wealth & broking | Wealth tech | Global
+iCapital | Mid-size | Wealth & broking | Alternatives | Global
+Carta | Mid-size | Wealth & broking | Equity management | Global
+Morningstar | Large | Wealth & broking | Investment research | Global
+MSCI | Large | Wealth & broking | Index, analytics | Global
+FactSet | Large | Wealth & broking | Financial data | Global
+Broadridge | Large | Wealth & broking | Capital markets tech | Global
+SS&C Technologies | Large | Wealth & broking | Fund tech | Global
+Clearwater Analytics | Mid-size | Wealth & broking | Investment accounting | Global
+Optiver | Large | Wealth & broking | Trading | Global
+StoneX | Large | Wealth & broking | Capital markets | Global
+
+# ---------- Insurtech ----------
+Acko | Mid-size | Insurtech | Digital insurance | India
+Digit Insurance | Large | Insurtech | Digital insurance | India
+Policybazaar | Large | Insurtech | Insurance marketplace | India
+InsuranceDekho | Mid-size | Insurtech | Insurance marketplace | India
+Ditto Insurance | Startup | Insurtech | Insurance advisory | India
+Plum | Startup | Insurtech | Group health | India
+Onsurity | Startup | Insurtech | Group health | India
+Turtlemint | Mid-size | Insurtech | Insurance distribution | India
+RenewBuy | Mid-size | Insurtech | Insurance distribution | India
+
+# ---------- Crypto and web3 ----------
+CoinDCX | Mid-size | Crypto | Crypto exchange | India
+CoinSwitch | Mid-size | Crypto | Crypto exchange | India
+Mudrex | Startup | Crypto | Crypto investing | India
+ZebPay | Startup | Crypto | Crypto exchange | India
+Transak | Startup | Crypto | Crypto payments | India
+Polygon | Mid-size | Crypto | Blockchain | Global
+Coinbase | Large | Crypto | Crypto exchange | Global
+Kraken | Mid-size | Crypto | Crypto exchange | Global
+Gemini | Mid-size | Crypto | Crypto exchange | Global
+Circle | Large | Crypto | Stablecoins | Global
+Ripple | Mid-size | Crypto | Cross-border, crypto | Global
+Paxos | Mid-size | Crypto | Stablecoins | Global
+Fireblocks | Mid-size | Crypto | Crypto infra | Global
+BitGo | Mid-size | Crypto | Custody | Global
+Anchorage Digital | Mid-size | Crypto | Custody | Global
+MoonPay | Mid-size | Crypto | Crypto payments | Global
+OKX | Large | Crypto | Crypto exchange | Global
+Crypto.com | Large | Crypto | Crypto exchange | Global
+Binance | Large | Crypto | Crypto exchange | Global
+Alchemy | Mid-size | Crypto | Crypto infra | Global
+
+# ---------- Global card networks, payments and global banks with India teams ----------
+Visa | Large | Payments | Card network | Global
+Mastercard | Large | Payments | Card network | Global
+American Express | Large | Payments | Cards | Global
+PayPal | Large | Payments | Payments | Global
+Stripe | Large | Payments | Payments | Global
+Adyen | Large | Payments | Payments | Global
+Block | Large | Payments | Square, Cash App | Global
+Fiserv | Large | Payments | Payments tech | Global
+FIS | Large | Payments | Banking & payments tech | Global
+Global Payments | Large | Payments | Payments | Global
+Worldline | Large | Payments | Payments | Global
+Worldpay | Large | Payments | Payments | Global
+Jack Henry | Large | Banking tech | Banking tech | Global
+Western Union | Large | Payments | Cross-border payments | Global
+MoneyGram | Large | Payments | Cross-border payments | Global
+Remitly | Large | Payments | Remittances | Global
+Wise | Large | Payments | Cross-border payments | Global
+Payoneer | Large | Payments | Cross-border payments | Global
+Nium | Mid-size | Payments | Cross-border payments | Global
+Airwallex | Mid-size | Payments | Cross-border payments | Global
+Rapyd | Mid-size | Payments | Payments | Global
+Checkout.com | Mid-size | Payments | Payments | Global
+Thunes | Mid-size | Payments | Cross-border payments | Global
+Tazapay | Startup | Payments | Cross-border payments | Global
+dLocal | Mid-size | Payments | Payments | Global
+EBANX | Mid-size | Payments | Payments | Global
+Flywire | Large | Payments | Cross-border payments | Global
+Toast | Large | Payments | Restaurant payments | Global
+Paddle | Mid-size | Payments | Payments | Global
+Chargebee | Mid-size | Payments | Billing | Global
+Zuora | Mid-size | Payments | Billing | Global
+Bill.com | Large | Payments | AP/AR | Global
+Brex | Mid-size | Payments | Corporate cards | Global
+Ramp | Mid-size | Payments | Corporate cards | Global
+Mercury | Mid-size | Payments | Business banking | Global
+Pleo | Mid-size | Payments | Spend management | Global
+Payhawk | Mid-size | Payments | Spend management | Global
+Spendesk | Mid-size | Payments | Spend management | Global
+Mollie | Mid-size | Payments | Payments | Global
+Klarna | Large | Payments | BNPL | Global
+Affirm | Large | Payments | BNPL | Global
+Zip | Mid-size | Payments | BNPL | Global
+Atome | Mid-size | Payments | BNPL | Global
+Tabby | Mid-size | Payments | BNPL | Global
+Tamara | Mid-size | Payments | BNPL | Global
+Xendit | Mid-size | Payments | Payments | Global
+Deel | Mid-size | Payments | Global payroll | Global
+Remote | Mid-size | Payments | Global payroll | Global
+Papaya Global | Mid-size | Payments | Global payroll | Global
+Rippling | Large | Payments | Payroll, spend | Global
+Oyster | Mid-size | Payments | Global payroll | Global
+Tide | Mid-size | Payments | SME banking | Global
+Aspire | Mid-size | Payments | SME banking | Global
+Bluevine | Mid-size | Payments | SME banking | Global
+Revolut | Large | Payments | Neobank | Global
+Monzo | Mid-size | Payments | Neobank | Global
+Starling Bank | Mid-size | Payments | Neobank | Global
+N26 | Mid-size | Payments | Neobank | Global
+Nubank | Large | Payments | Neobank | Global
+Chime | Large | Payments | Neobank | Global
+SoFi | Large | Payments | Neobank | Global
+Moniepoint | Mid-size | Payments | Payments, banking | Global
+Flutterwave | Mid-size | Payments | Payments | Global
+Chipper Cash | Mid-size | Payments | Payments | Global
+Upgrade | Mid-size | Lending | Consumer lending | Global
+LendingClub | Large | Lending | Consumer lending | Global
+Upstart | Large | Lending | Consumer lending | Global
+Funding Circle | Mid-size | Lending | SME lending | Global
+OakNorth | Mid-size | Lending | SME lending | Global
+Tala | Mid-size | Lending | Consumer lending | Global
+JPMorgan Chase | Large | Bank | Global bank | Global
+Goldman Sachs | Large | Bank | Global bank | Global
+Morgan Stanley | Large | Bank | Global bank | Global
+Citi | Large | Bank | Global bank | Global
+Wells Fargo | Large | Bank | Global bank | Global
+Bank of America | Large | Bank | Global bank | Global
+Barclays | Large | Bank | Global bank | Global
+HSBC | Large | Bank | Global bank | Global
+Standard Chartered | Large | Bank | Global bank | Global
+Deutsche Bank | Large | Bank | Global bank | Global
+UBS | Large | Bank | Global bank | Global
+BNP Paribas | Large | Bank | Global bank | Global
+Societe Generale | Large | Bank | Global bank | Global
+NatWest Group | Large | Bank | Global bank | Global
+Lloyds Banking Group | Large | Bank | Global bank | Global
+ANZ | Large | Bank | Global bank | Global
+Commonwealth Bank | Large | Bank | Global bank | Global
+Westpac | Large | Bank | Global bank | Global
+Mizuho | Large | Bank | Global bank | Global
+MUFG | Large | Bank | Global bank | Global
+SMBC | Large | Bank | Global bank | Global
+Nomura | Large | Bank | Global bank | Global
+Macquarie | Large | Bank | Global bank | Global
+BNY | Large | Bank | Custody bank | Global
+State Street | Large | Bank | Custody bank | Global
+Northern Trust | Large | Bank | Custody bank | Global
+Capital One | Large | Bank | Cards, bank | Global
+Synchrony | Large | Bank | Consumer finance | Global
+US Bank | Large | Bank | Global bank | Global
+PNC | Large | Bank | Global bank | Global
+Truist | Large | Bank | Global bank | Global
+TIAA | Large | Bank | Retirement, asset management | Global
+Principal Financial Group | Large | Bank | Retirement, asset management | Global
+Moody's | Large | KYC & RegTech | Ratings, risk | Global
+S&P Global | Large | KYC & RegTech | Ratings, data | Global

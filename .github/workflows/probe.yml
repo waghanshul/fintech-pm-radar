@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "probe/candidates.txt"
+      - "probe/master_list.txt"
       - "scraper/probe.py"
 
 permissions:
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

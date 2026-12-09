@@ -286,6 +286,34 @@ def fetch_smartrecruiters(company: dict) -> list[Candidate]:
 
 
 # --------------------------------------------------------------------------
+# Workable
+# --------------------------------------------------------------------------
+
+def fetch_workable(company: dict) -> list[Candidate]:
+    slug = company["slug"]
+    data = get_json(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true")
+    out = []
+    for j in data.get("jobs") or []:
+        locs = [j.get("city", ""), j.get("state", ""), j.get("country", "")]
+        for loc in j.get("locations") or []:
+            locs += [loc.get("city", ""), loc.get("region", ""), loc.get("country", "")]
+        remote = bool(j.get("telecommuting"))
+        shortcode = j.get("shortcode", "")
+        out.append(Candidate(
+            native_id=str(shortcode or j.get("id")),
+            title=j.get("title", ""),
+            company=company["name"],
+            url=j.get("url") or j.get("application_url") or f"https://apply.workable.com/{slug}/j/{shortcode}/",
+            location_texts=locs,
+            remote_flag=remote,
+            posted=_iso_date(j.get("published_on") or j.get("created_at")),
+            description=strip_html(j.get("description")),
+            display_location=", ".join(x for x in (j.get("city"), j.get("country")) if x),
+        ))
+    return out
+
+
+# --------------------------------------------------------------------------
 # Aggregators
 # --------------------------------------------------------------------------
 
@@ -375,6 +403,7 @@ FETCHERS = {
     "ashby": fetch_ashby,
     "workday": fetch_workday,
     "smartrecruiters": fetch_smartrecruiters,
+    "workable": fetch_workable,
     "adzuna": fetch_adzuna,
     "remotive": fetch_remotive,
     "remoteok": fetch_remoteok,
