@@ -14,7 +14,8 @@ GitHub Pages hosts the site. Nothing needs installing.
 2. Every 4 hours, `.github/workflows/scrape.yml` runs `python -m scraper.run`, which:
    - reads each company's public job feed (Greenhouse, Lever, Ashby, Workday, SmartRecruiters),
    - twice a day also reads Remotive, Remote OK and (optionally) Adzuna India,
-   - keeps only early-career product titles in India / India-remote / global-remote,
+   - keeps only early-career product titles in India / India-remote / global-remote
+     (plus plain "Product Manager" roles whose description asks for 2 years or less),
    - for job-site listings, keeps only fintech roles,
    - reads the experience requirement from the description,
    - records when each role was first found and removes roles that have closed,
@@ -57,6 +58,13 @@ Edit `companies.json` on GitHub (pencil icon) and copy a line with the same `ats
 
 Saving the file starts a check automatically. If a source shows red in **Source health**,
 its slug is probably wrong.
+
+## Finding more companies
+
+`probe/candidates.txt` lists fintech names. Editing it runs **Find company job boards**,
+which tries likely slugs on Greenhouse, Lever and Ashby and writes the boards that answered
+(with how many India jobs each has) to `probe/results.json`. Review the hits, since a slug can
+belong to an unrelated company, then add the real ones to `companies.json`.
 
 ## Notes
 
