@@ -1,13 +1,32 @@
 {
- "generated_at": "2026-12-22T02:14:23+00:00",
+ "generated_at": "2026-12-22T11:50:29+00:00",
  "counts": {
-  "jobs": 1,
-  "new_this_run": 0,
+  "jobs": 3,
+  "new_this_run": 2,
   "sources_ok": 95,
   "sources_failed": 0,
   "manual_companies": 292
  },
  "jobs": [
+  {
+   "id": "workday:mastercard/CorporateCareers:/job/Gurgaon-India/Specialist-Product-Management_R-296464",
+   "source_key": "workday:mastercard/CorporateCareers",
+   "title": "Specialist Product Management",
+   "role_type": "Specialist, Product Management",
+   "company": "Mastercard",
+   "segment": "Large",
+   "domain": "Card network",
+   "category": "Payments",
+   "location": "Gurgaon, India",
+   "location_type": "India",
+   "experience": "",
+   "posted": "2026-12-22",
+   "first_seen": "2026-12-22T11:50:29+00:00",
+   "last_seen": "2026-12-22T11:50:29+00:00",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Gurgaon-India/Specialist-Product-Management_R-296464",
+   "source": "Workday",
+   "via_aggregator": false
+  },
   {
    "id": "lever:fampay:b11c81ce-fe5c-4eb6-a3e1-d268dd3ad926",
    "source_key": "lever:fampay",
@@ -22,8 +41,27 @@
    "experience": "2–4 yrs",
    "posted": "2026-10-12",
    "first_seen": "2026-12-09T06:39:39+00:00",
-   "last_seen": "2026-12-22T02:14:23+00:00",
+   "last_seen": "2026-12-22T11:50:29+00:00",
    "url": "https://jobs.lever.co/fampay/b11c81ce-fe5c-4eb6-a3e1-d268dd3ad926",
+   "source": "Lever",
+   "via_aggregator": false
+  },
+  {
+   "id": "lever:paytm:fec8e98b-d09b-4edb-b5a9-fe04aa079a3c",
+   "source_key": "lever:paytm",
+   "title": "Product Management - UPI Product | Experience : 2-3 yrs",
+   "role_type": "Product Manager (≤2 yrs asked)",
+   "company": "Paytm",
+   "segment": "Large",
+   "domain": "Payments, lending",
+   "category": "Payments",
+   "location": "Bangalore, Karnataka",
+   "location_type": "India",
+   "experience": "2–3 yrs",
+   "posted": "2026-07-28",
+   "first_seen": "2026-12-22T11:50:29+00:00",
+   "last_seen": "2026-12-22T11:50:29+00:00",
+   "url": "https://jobs.lever.co/paytm/fec8e98b-d09b-4edb-b5a9-fe04aa079a3c",
    "source": "Lever",
    "via_aggregator": false
   }
