@@ -1,13 +1,32 @@
 {
- "generated_at": "2026-12-24T00:31:46+00:00",
+ "generated_at": "2026-12-24T11:44:12+00:00",
  "counts": {
-  "jobs": 3,
-  "new_this_run": 0,
+  "jobs": 4,
+  "new_this_run": 1,
   "sources_ok": 95,
   "sources_failed": 0,
   "manual_companies": 292
  },
  "jobs": [
+  {
+   "id": "lever:paytm:54bf71dc-4496-4d3d-a6db-24d7e71f54b9",
+   "source_key": "lever:paytm",
+   "title": "Product Management - Product Manager | Experience :2 - 5 yrs",
+   "role_type": "Product Manager (≤2 yrs asked)",
+   "company": "Paytm",
+   "segment": "Large",
+   "domain": "Payments, lending",
+   "category": "Payments",
+   "location": "Noida, Uttar Pradesh",
+   "location_type": "India",
+   "experience": "2–5 yrs",
+   "posted": "2026-12-24",
+   "first_seen": "2026-12-24T11:44:12+00:00",
+   "last_seen": "2026-12-24T11:44:12+00:00",
+   "url": "https://jobs.lever.co/paytm/54bf71dc-4496-4d3d-a6db-24d7e71f54b9",
+   "source": "Lever",
+   "via_aggregator": false
+  },
   {
    "id": "workday:mastercard/CorporateCareers:/job/Gurgaon-India/Specialist-Product-Management_R-296464",
    "source_key": "workday:mastercard/CorporateCareers",
@@ -20,9 +39,9 @@
    "location": "Gurgaon, India",
    "location_type": "India",
    "experience": "",
-   "posted": "2026-12-23",
+   "posted": "2026-12-22",
    "first_seen": "2026-12-22T11:50:29+00:00",
-   "last_seen": "2026-12-24T00:31:46+00:00",
+   "last_seen": "2026-12-24T11:44:12+00:00",
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Gurgaon-India/Specialist-Product-Management_R-296464",
    "source": "Workday",
    "via_aggregator": false
@@ -41,7 +60,7 @@
    "experience": "2–4 yrs",
    "posted": "2026-10-12",
    "first_seen": "2026-12-09T06:39:39+00:00",
-   "last_seen": "2026-12-24T00:31:46+00:00",
+   "last_seen": "2026-12-24T11:44:12+00:00",
    "url": "https://jobs.lever.co/fampay/b11c81ce-fe5c-4eb6-a3e1-d268dd3ad926",
    "source": "Lever",
    "via_aggregator": false
@@ -60,7 +79,7 @@
    "experience": "2–3 yrs",
    "posted": "2026-07-28",
    "first_seen": "2026-12-22T11:50:29+00:00",
-   "last_seen": "2026-12-24T00:31:46+00:00",
+   "last_seen": "2026-12-24T11:44:12+00:00",
    "url": "https://jobs.lever.co/paytm/fec8e98b-d09b-4edb-b5a9-fe04aa079a3c",
    "source": "Lever",
    "via_aggregator": false
